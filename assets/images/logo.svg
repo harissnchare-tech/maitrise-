@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" width="400" height="100">
+    <defs>
+        <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#2563EB;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#7C3AED;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+    <text x="0" y="65" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="bold" fill="url(#gradient)">HARISS</text>
+    <text x="195" y="65" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="300" fill="#94A3B8">Academy</text>
+</svg>

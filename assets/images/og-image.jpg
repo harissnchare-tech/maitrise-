@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            width: 1200px;
+            height: 630px;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #2563EB 0%, #7C3AED 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            padding: 60px;
+        }
+        h1 {
+            font-size: 72px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        .highlight {
+            background: rgba(255,255,255,0.15);
+            padding: 5px 20px;
+            border-radius: 10px;
+        }
+        p {
+            font-size: 28px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 30px;
+            border-radius: 50px;
+            font-size: 18px;
+            margin-top: 30px;
+        }
+        .emoji {
+            font-size: 50px;
+            display: block;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="emoji">🚀</span>
+        <h1>HARISS <span class="highlight">Academy</span></h1>
+        <p>L'informatique à la portée de tous</p>
+        <div class="badge">📚 Apprenez Word, Excel &amp; PowerPoint dès 6 ans</div>
+    </div>
+</body>
+</html>
