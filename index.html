@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <!-- ============================================================
+    META-DONNÉES DE BASE
+    ============================================================ -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- ============================================================
+    INFORMATIONS PRINCIPALES
+    ============================================================ -->
+    <title>HARISS – L'informatique à la portée de tous</title>
+    <meta name="description" content="Apprenez Microsoft Word, Excel et PowerPoint grâce à des cours interactifs, des exercices pratiques et des quiz conçus pour tous, même les enfants dès 6 ans.">
+    <meta name="keywords" content="apprendre Word, Excel, PowerPoint, cours informatique enfants, formation Microsoft Office, HARISS">
+    <meta name="author" content="HARISS Academy">
+    <meta name="robots" content="index, follow">
+
+    <!-- ============================================================
+    OPEN GRAPH (pour les réseaux sociaux)
+    ============================================================ -->
+    <meta property="og:title" content="HARISS – L'informatique à la portée de tous">
+    <meta property="og:description" content="Apprenez Microsoft Word, Excel et PowerPoint grâce à des cours interactifs pour tous, même les enfants dès 6 ans.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hariss.fr">
+    <meta property="og:image" content="https://hariss.fr/assets/images/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="HARISS Academy">
+
+    <!-- ============================================================
+    TWITTER CARDS
+    ============================================================ -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HARISS – L'informatique à la portée de tous">
+    <meta name="twitter:description" content="Apprenez Microsoft Office avec des cours interactifs pour tous, même les enfants dès 6 ans.">
+    <meta name="twitter:image" content="https://hariss.fr/assets/images/og-image.jpg">
+
+    <!-- ============================================================
+    GOOGLE SEARCH CONSOLE
+    ============================================================ -->
+    <meta name="google-site-verification" content="VOTRE_CODE_DE_VERIFICATION_ICI">
+
+    <!-- ============================================================
+    CANONICAL
+    ============================================================ -->
+    <link rel="canonical" href="https://hariss.fr/">
+
+    <!-- ============================================================
+    FAVICON
+    ============================================================ -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png">
+
+    <!-- ============================================================
+    FEUILLE DE STYLE PRINCIPALE
+    ============================================================ -->
+    <link rel="stylesheet" href="style.css">
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+
+<body>
+    <!-- ============================================================
+    EN-TÊTE / NAVIGATION
+    ============================================================ -->
+    <header class="site-header" role="banner" aria-label="En-tête du site">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="#accueil" aria-label="HARISS – Accueil">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+
+            <!-- Navigation principale -->
+            <nav class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active" aria-current="page">Accueil</a></li>
+                    <li><a href="#formations" class="nav-link">Formations</a></li>
+                    <li><a href="#exercices" class="nav-link">Exercices</a></li>
+                    <li><a href="#temoignages" class="nav-link">Témoignages</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Boutons d'action -->
+            <div class="header-actions">
+                <a href="#connexion" class="btn btn-ghost" aria-label="Se connecter">Se connecter</a>
+                <a href="#inscription" class="btn btn-primary" aria-label="S'inscrire gratuitement">S'inscrire</a>
+            </div>
+
+            <!-- Menu hamburger (mobile) -->
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu mobile">
+            <ul class="mobile-nav-list">
+                <li><a href="#accueil" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="#exercices" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="#temoignages" class="mobile-nav-link">Témoignages</a></li>
+                <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+                <li><a href="#connexion" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="#inscription" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ============================================================
+    CONTENU PRINCIPAL
+    ============================================================ -->
+    <main role="main">
+
+        <!-- ============================================================
+        SECTION 1 – ACCUEIL / HERO
+        ============================================================ -->
+        <section id="accueil" class="hero-section" aria-labelledby="hero-title">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <!-- Badge -->
+                    <div class="hero-badge">
+                        <span class="badge-text">🎓 Plateforme d'apprentissage</span>
+                    </div>
+
+                    <!-- Titre principal -->
+                    <h1 id="hero-title" class="hero-title">
+                        <span class="hero-gradient-text">HARISS</span>
+                        <br>
+                        <span class="hero-subtitle">L'informatique à la portée de tous</span>
+                    </h1>
+
+                    <!-- Phrase d'accroche -->
+                    <p class="hero-description">
+                        Apprenez <strong>Microsoft Word</strong>, <strong>Excel</strong> et <strong>PowerPoint</strong>
+                        grâce à des cours interactifs, des exercices pratiques et des quiz conçus pour tous,
+                        même les enfants dès <strong>6 ans</strong>.
+                    </p>
+
+                    <!-- Boutons d'action -->
+                    <div class="hero-actions">
+                        <a href="#inscription" class="btn btn-primary btn-large">
+                            🚀 Commencer gratuitement
+                        </a>
+                        <a href="#formations" class="btn btn-secondary btn-large">
+                            Découvrir les formations →
+                        </a>
+                    </div>
+
+                    <!-- Statistiques animées -->
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="15000">0</span>
+                            <span class="stat-label">Étudiants</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="120">0</span>
+                            <span class="stat-label">Cours</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="98" data-suffix="%">0%</span>
+                            <span class="stat-label">Satisfaction</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="4.8">0</span>
+                            <span class="stat-label">⭐ Note moyenne</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Illustration / Image de la hero -->
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="hero-illustration">
+                        <div class="glass-card floating">
+                            <div class="illustration-content">
+                                <span class="illustration-icon">💻</span>
+                                <span class="illustration-text">Apprenez à votre rythme</span>
+                            </div>
+                        </div>
+                        <div class="glass-card floating-delay">
+                            <div class="illustration-content">
+                                <span class="illustration-icon">📚</span>
+                                <span class="illustration-text">Cours pour tous les âges</span>
+                            </div>
+                        </div>
+                        <div class="glass-card floating-delay-2">
+                            <div class="illustration-content">
+                                <span class="illustration-icon">🏆</span>
+                                <span class="illustration-text">Certificats à la clé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vague décorative -->
+            <div class="hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                    <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,75 1440,60 L1440,120 L0,120 Z" fill="#f8fafc"/>
+                </svg>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 2 – PRÉSENTATION DE HARISS
+        ============================================================ -->
+        <section class="about-section" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">À propos</span>
+                    <h2 id="about-title" class="section-title">
+                        Une plateforme pensée pour <span class="highlight">tous</span>
+                    </h2>
+                    <p class="section-description">
+                        HARISS est née d'une conviction : l'informatique doit être accessible à tous,
+                        sans exception. Nous rendons l'apprentissage de Microsoft Office simple,
+                        ludique et efficace.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🎯</div>
+                        <h3>Pour les enfants dès 6 ans</h3>
+                        <p>Des cours avec des mots simples, des exemples concrets et des exercices amusants.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🧑‍🏫</div>
+                        <h3>Pour les adultes débutants</h3>
+                        <p>Une progression naturelle qui part de zéro pour arriver à l'autonomie complète.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">📈</div>
+                        <h3>Pour les professionnels</h3>
+                        <p>Des astuces et techniques avancées pour gagner en productivité au quotidien.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 3 – POURQUOI CHOISIR HARISS
+        ============================================================ -->
+        <section class="why-section" aria-labelledby="why-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Pourquoi HARISS</span>
+                    <h2 id="why-title" class="section-title">
+                        Apprendre n'a jamais été aussi <span class="highlight">simple</span>
+                    </h2>
+                </div>
+
+                <div class="why-grid">
+                    <div class="why-item">
+                        <div class="why-number">01</div>
+                        <h3>Des cours structurés</h3>
+                        <p>Chaque leçon suit une progression logique : objectif, explication, exemple, exercice, correction.</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">02</div>
+                        <h3>Des exercices interactifs</h3>
+                        <p>Pratiquez immédiatement avec des exercices corrigés et des quiz pour valider vos acquis.</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">03</div>
+                        <h3>Une pédagogie adaptée</h3>
+                        <p>Des enfants de 6 ans aux adultes, notre méthode s'adapte à tous les niveaux et tous les âges.</p>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-number">04</div>
+                        <h3>Un suivi personnalisé</h3>
+                        <p>Votre tableau de bord vous montre votre progression, vos badges et vos réussites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 4 – NOS FORMATIONS
+        ============================================================ -->
+        <section id="formations" class="formations-section" aria-labelledby="formations-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Nos formations</span>
+                    <h2 id="formations-title" class="section-title">
+                        Maîtrisez la <span class="highlight">suite Microsoft Office</span>
+                    </h2>
+                    <p class="section-description">
+                        Des formations complètes de A à Z, conçues pour vous rendre autonome sur Word, Excel et PowerPoint.
+                    </p>
+                </div>
+
+                <div class="formations-grid">
+                    <!-- Carte Word -->
+                    <article class="formation-card glass-card">
+                        <div class="formation-icon">📄</div>
+                        <span class="formation-badge">Débutant à Expert</span>
+                        <h3>Microsoft Word</h3>
+                        <p>Créez des documents professionnels, mettez-les en forme et maîtrisez tous les outils de traitement de texte.</p>
+                        <ul class="formation-features">
+                            <li>✓ 45 leçons interactives</li>
+                            <li>✓ 120 exercices pratiques</li>
+                            <li>✓ 25 quiz</li>
+                            <li>✓ Certificat inclus</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Commencer la formation →</a>
+                    </article>
+
+                    <!-- Carte Excel -->
+                    <article class="formation-card glass-card">
+                        <div class="formation-icon">📊</div>
+                        <span class="formation-badge">Débutant à Expert</span>
+                        <h3>Microsoft Excel</h3>
+                        <p>Maîtrisez les tableurs, les formules, les graphiques et devenez un expert en analyse de données.</p>
+                        <ul class="formation-features">
+                            <li>✓ 50 leçons interactives</li>
+                            <li>✓ 150 exercices pratiques</li>
+                            <li>✓ 30 quiz</li>
+                            <li>✓ Certificat inclus</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Commencer la formation →</a>
+                    </article>
+
+                    <!-- Carte PowerPoint -->
+                    <article class="formation-card glass-card">
+                        <div class="formation-icon">🎤</div>
+                        <span class="formation-badge">Débutant à Expert</span>
+                        <h3>Microsoft PowerPoint</h3>
+                        <p>Créez des présentations percutantes avec des animations, des transitions et des supports visuels.</p>
+                        <ul class="formation-features">
+                            <li>✓ 40 leçons interactives</li>
+                            <li>✓ 100 exercices pratiques</li>
+                            <li>✓ 20 quiz</li>
+                            <li>✓ Certificat inclus</li>
+                        </ul>
+                        <a href="#" class="btn btn-outline">Commencer la formation →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 5 – EXERCICES
+        ============================================================ -->
+        <section id="exercices" class="exercices-section" aria-labelledby="exercices-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Exercices</span>
+                    <h2 id="exercices-title" class="section-title">
+                        Pratiquez avec des <span class="highlight">exercices interactifs</span>
+                    </h2>
+                    <p class="section-description">
+                        Mettez immédiatement en pratique ce que vous apprenez et vérifiez vos réponses.
+                    </p>
+                </div>
+
+                <div class="exercices-grid">
+                    <div class="exercice-card glass-card">
+                        <span class="exercice-level">Niveau 1</span>
+                        <h3>Word – Mise en forme de texte</h3>
+                        <p>Apprenez à mettre en gras, italique et souligner du texte.</p>
+                        <div class="exercice-meta">
+                            <span>📝 8 questions</span>
+                            <span>⏱️ 10 min</span>
+                        </div>
+                        <a href="#" class="btn btn-small">Commencer l'exercice</a>
+                    </div>
+
+                    <div class="exercice-card glass-card">
+                        <span class="exercice-level">Niveau 2</span>
+                        <h3>Excel – Formules de base</h3>
+                        <p>Utilisez SOMME, MOYENNE, MIN et MAX dans des tableaux.</p>
+                        <div class="exercice-meta">
+                            <span>📝 10 questions</span>
+                            <span>⏱️ 15 min</span>
+                        </div>
+                        <a href="#" class="btn btn-small">Commencer l'exercice</a>
+                    </div>
+
+                    <div class="exercice-card glass-card">
+                        <span class="exercice-level">Niveau 1</span>
+                        <h3>PowerPoint – Créer une diapositive</h3>
+                        <p>Ajoutez du texte, des images et des formes sur une diapositive.</p>
+                        <div class="exercice-meta">
+                            <span>📝 6 questions</span>
+                            <span>⏱️ 8 min</span>
+                        </div>
+                        <a href="#" class="btn btn-small">Commencer l'exercice</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 6 – TÉMOIGNAGES
+        ============================================================ -->
+        <section id="temoignages" class="temoignages-section" aria-labelledby="temoignages-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Témoignages</span>
+                    <h2 id="temoignages-title" class="section-title">
+                        Ce que disent nos <span class="highlight">étudiants</span>
+                    </h2>
+                </div>
+
+                <div class="temoignages-grid">
+                    <blockquote class="temoignage-card glass-card">
+                        <div class="temoignage-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="temoignage-text">
+                            "J'ai 62 ans et je n'avais jamais touché un ordinateur. Grâce à HARISS, je sais maintenant
+                            écrire des lettres avec Word et faire des tableaux avec Excel. C'est incroyable !"
+                        </p>
+                        <footer class="temoignage-author">
+                            <span class="author-name">Marie-Claire D.</span>
+                            <span class="author-info">Retraitée, 62 ans</span>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="temoignage-card glass-card">
+                        <div class="temoignage-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="temoignage-text">
+                            "Mon fils de 8 ans adore les cours. Les explications sont si simples qu'il apprend
+                            tout seul. Il a même créé sa première présentation PowerPoint !"
+                        </p>
+                        <footer class="temoignage-author">
+                            <span class="author-name">Thomas L.</span>
+                            <span class="author-info">Père de famille</span>
+                        </footer>
+                    </blockquote>
+
+                    <blockquote class="temoignage-card glass-card">
+                        <div class="temoignage-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="temoignage-text">
+                            "Je suis assistante administrative et HARISS m'a permis d'approfondir mes compétences
+                            sur Excel. Les astuces professionnelles m'ont fait gagner un temps précieux."
+                        </p>
+                        <footer class="temoignage-author">
+                            <span class="author-name">Sophie M.</span>
+                            <span class="author-info">Assistante administrative</span>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 7 – FAQ
+        ============================================================ -->
+        <section id="faq" class="faq-section" aria-labelledby="faq-title">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">FAQ</span>
+                    <h2 id="faq-title" class="section-title">
+                        Foire aux <span class="highlight">questions</span>
+                    </h2>
+                </div>
+
+                <div class="faq-list">
+                    <!-- Question 1 -->
+                    <details class="faq-item" open>
+                        <summary class="faq-question">
+                            Est-ce que HARISS est vraiment gratuit ?
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Oui ! HARISS propose un accès gratuit à l'ensemble des cours, exercices et quiz.
+                            Aucune carte bancaire n'est demandée. Nous croyons que l'éducation doit être accessible à tous.</p>
+                        </div>
+                    </details>
+
+                    <!-- Question 2 -->
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            Est-ce que mon enfant de 6 ans peut vraiment comprendre ?
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Absolument ! Tous nos cours utilisent un langage simple, des exemples de la vie quotidienne
+                            et des illustrations. Nous avons testé nos contenus avec des enfants de 6 ans avec succès.</p>
+                        </div>
+                    </details>
+
+                    <!-- Question 3 -->
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            Quels sont les prérequis pour commencer ?
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Aucun ! Nous commençons littéralement par "Qu'est-ce qu'un ordinateur ?" et nous
+                            progressons pas à pas. Vous n'avez besoin d'aucune connaissance préalable.</p>
+                        </div>
+                    </details>
+
+                    <!-- Question 4 -->
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            Comment suivre ma progression ?
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Votre tableau de bord personnel affiche votre progression en temps réel : modules terminés,
+                            scores des quiz, temps passé, badges gagnés et bien plus encore.</p>
+                        </div>
+                    </details>
+
+                    <!-- Question 5 -->
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            Puis-je obtenir un certificat à la fin ?
+                            <span class="faq-icon" aria-hidden="true">▼</span>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Oui ! Lorsque vous terminez tous les modules d'une formation avec succès, vous recevez
+                            un certificat virtuel attestant de vos compétences.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+        SECTION 8 – APPEL À L'ACTION FINAL
+        ============================================================ -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-content glass-card">
+                    <h2 id="cta-title" class="cta-title">
+                        Prêt à <span class="highlight">commencer</span> votre aventure ?
+                    </h2>
+                    <p class="cta-description">
+                        Rejoignez des milliers d'apprenants et maîtrisez Word, Excel et PowerPoint
+                        à votre rythme, dès aujourd'hui.
+                    </p>
+                    <a href="#inscription" class="btn btn-primary btn-large">
+                        🚀 Commencer gratuitement
+                    </a>
+                    <p class="cta-small">Aucune carte bancaire requise • Accès immédiat</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+    PIED DE PAGE
+    ============================================================ -->
+    <footer class="site-footer" role="contentinfo" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Colonne 1 : Logo et description -->
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="#accueil">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">
+                        HARISS – L'informatique à la portée de tous.<br>
+                        Apprenez Microsoft Office simplement et gratuitement.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+
+                <!-- Colonne 2 : Formations -->
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="#">Microsoft Word</a></li>
+                        <li><a href="#">Microsoft Excel</a></li>
+                        <li><a href="#">Microsoft PowerPoint</a></li>
+                        <li><a href="#">Toutes les formations</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 3 : Ressources -->
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="#">Exercices</a></li>
+                        <li><a href="#">Quiz</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Colonne 4 : Légal -->
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================
+    SCRIPTS
+    ============================================================ -->
+    <!-- Fichier JavaScript principal -->
+    <script src="script.js" defer></script>
+
+    <!-- ============================================================
+    DONNÉES STRUCTURÉES SCHEMA.ORG (JSON-LD)
+    ============================================================ -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "EducationalOrganization",
+            "name": "HARISS Academy",
+            "description": "Plateforme d'apprentissage de Microsoft Office pour tous, dès 6 ans.",
+            "url": "https://hariss.fr",
+            "logo": "https://hariss.fr/assets/images/logo.png",
+            "sameAs": [
+                "https://facebook.com/hariss",
+                "https://twitter.com/hariss",
+                "https://youtube.com/hariss"
+            ],
+            "offers": {
+                "@type": "Offer",
+                "description": "Accès gratuit à toutes les formations",
+                "price": "0",
+                "priceCurrency": "EUR"
+            },
+            "hasCourse": [
+                {
+                    "@type": "Course",
+                    "name": "Microsoft Word – De débutant à expert",
+                    "description": "Formation complète sur Microsoft Word pour tous les niveaux.",
+                    "provider": {
+                        "@type": "Organization",
+                        "name": "HARISS Academy"
+                    }
+                },
+                {
+                    "@type": "Course",
+                    "name": "Microsoft Excel – De débutant à expert",
+                    "description": "Formation complète sur Microsoft Excel pour tous les niveaux.",
+                    "provider": {
+                        "@type": "Organization",
+                        "name": "HARISS Academy"
+                    }
+                },
+                {
+                    "@type": "Course",
+                    "name": "Microsoft PowerPoint – De débutant à expert",
+                    "description": "Formation complète sur Microsoft PowerPoint pour tous les niveaux.",
+                    "provider": {
+                        "@type": "Organization",
+                        "name": "HARISS Academy"
+                    }
+                }
+            ]
+        }
+    </script>
+</body>
+</html>

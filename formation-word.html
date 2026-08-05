@@ -1,0 +1,2452 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Formation Microsoft Word – HARISS Academy</title>
+    <meta name="description" content="Formation complète Microsoft Word : de débutant à expert. Cours, exercices et quiz pour maîtriser Word.">
+    <link rel="canonical" href="https://hariss.fr/formation-word.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chapitre-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-xl);
+            padding: var(--spacing-6);
+            transition: all var(--transition-base);
+            margin-bottom: var(--spacing-4);
+        }
+        .chapitre-card:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-lg);
+        }
+        .chapitre-card .chapitre-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-4);
+            cursor: pointer;
+        }
+        .chapitre-card .chapitre-number {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-extrabold);
+            color: var(--color-primary);
+            min-width: 50px;
+        }
+        .chapitre-card .chapitre-title {
+            flex: 1;
+            font-weight: var(--font-weight-semibold);
+        }
+        .chapitre-card .chapitre-badge {
+            font-size: var(--font-size-xs);
+            padding: var(--spacing-1) var(--spacing-3);
+            border-radius: var(--border-radius-full);
+            background: var(--color-primary-lighter);
+            color: var(--color-primary);
+        }
+        .chapitre-content {
+            display: none;
+            margin-top: var(--spacing-4);
+            padding-top: var(--spacing-4);
+            border-top: 1px solid var(--color-gray-200);
+        }
+        .chapitre-card.open .chapitre-content {
+            display: block;
+        }
+        .chapitre-content ul {
+            list-style: disc;
+            padding-left: var(--spacing-6);
+            color: var(--color-gray-600);
+        }
+        .chapitre-content ul li {
+            margin-bottom: var(--spacing-2);
+        }
+        .chapitre-content .btn {
+            margin-top: var(--spacing-4);
+        }
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--color-gray-200);
+            border-radius: var(--border-radius-full);
+            overflow: hidden;
+            margin: var(--spacing-4) 0;
+        }
+        .progress-bar .progress-fill {
+            height: 100%;
+            background: var(--color-primary-gradient);
+            border-radius: var(--border-radius-full);
+            transition: width 0.5s ease;
+            width: 0%;
+        }
+    </style>
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link active" aria-current="page">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="hero-section" style="min-height: auto; padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Formation</span>
+                    <h1 class="section-title">Microsoft <span class="highlight">Word</span></h1>
+                    <p class="section-description">De débutant à expert, maîtrisez le traitement de texte le plus utilisé au monde.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progression -->
+        <section style="padding: 0 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <div class="glass-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-4);">
+                        <div>
+                            <h3 style="margin-bottom: var(--spacing-1);">Votre progression</h3>
+                            <p style="font-size: var(--font-size-sm); color: var(--color-gray-500);">0% terminé</p>
+                        </div>
+                        <div style="flex: 1; max-width: 400px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%;"></div>
+                            </div>
+                        </div>
+                        <span style="font-weight: var(--font-weight-semibold); color: var(--color-primary);">0/45 chapitres</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chapitres -->
+        <section style="padding: var(--spacing-8) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <h2 style="margin-bottom: var(--spacing-6);">📚 Tous les chapitres</h2>
+
+                <!-- Partie 1: Les bases -->
+                <h3 style="margin: var(--spacing-8) 0 var(--spacing-4); color: var(--color-primary);">Partie 1 : Les bases de l'ordinateur</h3>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">01</span>
+                        <span class="chapitre-title">Qu'est-ce qu'un ordinateur ?</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Comprendre ce qu'est un ordinateur et à quoi il sert.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>Un ordinateur est une machine qui nous aide à faire des choses avec des informations : écrire, calculer, dessiner, regarder des vidéos, jouer...</p>
+                        <ul>
+                            <li>💻 Il a un écran pour voir</li>
+                            <li>⌨️ Un clavier pour écrire</li>
+                            <li>🖱️ Une souris pour cliquer</li>
+                            <li>🧠 Un cerveau (le processeur) qui fait les calculs</li>
+                        </ul>
+                        <h4 style="margin-top: var(--spacing-4);">✏️ Activité</h4>
+                        <p>Regarde autour de toi : combien d'ordinateurs vois-tu ?</p>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">02</span>
+                        <span class="chapitre-title">La souris et le clavier</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Apprendre à utiliser la souris et le clavier.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>La souris sert à pointer et cliquer sur les choses à l'écran. Le clavier sert à écrire des lettres, des chiffres et des symboles.</p>
+                        <ul>
+                            <li>🖱️ Souris : clique gauche = sélectionner, clique droit = menu</li>
+                            <li>⌨️ Clavier : les lettres A à Z, les chiffres 0 à 9</li>
+                            <li>🔑 Touches importantes : Entrée, Espace, Effacer</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">03</span>
+                        <span class="chapitre-title">L'écran et le bureau Windows</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Découvrir l'écran d'un ordinateur et le bureau Windows.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>L'écran est comme une grande table de travail. Le bureau Windows est la première chose que tu vois quand l'ordinateur démarre.</p>
+                        <ul>
+                            <li>🖥️ Le bureau : c'est comme un grand tapis</li>
+                            <li>📁 Les icônes : ce sont des raccourcis vers tes documents</li>
+                            <li>🪟 La barre des tâches : en bas de l'écran, pour ouvrir les programmes</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <!-- Partie 2: Découverte de Word -->
+                <h3 style="margin: var(--spacing-8) 0 var(--spacing-4); color: var(--color-primary);">Partie 2 : Découverte de Word</h3>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">04</span>
+                        <span class="chapitre-title">Ouvrir Microsoft Word</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Apprendre à ouvrir Microsoft Word.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>Pour ouvrir Word, cherche l'icône W bleue dans le menu Démarrer ou sur ton bureau.</p>
+                        <ul>
+                            <li>🪟 Clique sur le bouton Démarrer (en bas à gauche)</li>
+                            <li>📝 Cherche "Word" dans la liste des programmes</li>
+                            <li>📄 Clique sur l'icône pour ouvrir Word</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">05</span>
+                        <span class="chapitre-title">Créer un document</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Créer son premier document Word.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>Quand Word est ouvert, tu vois une page blanche : c'est ton nouveau document ! C'est comme une feuille de papier virtuelle.</p>
+                        <ul>
+                            <li>📄 Une page blanche apparaît</li>
+                            <li>✏️ Tu peux écrire directement avec le clavier</li>
+                            <li>💾 Pense à enregistrer ton travail !</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">06</span>
+                        <span class="chapitre-title">Enregistrer un document</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Apprendre à enregistrer un document pour ne pas perdre son travail.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>Enregistrer son document, c'est comme ranger sa feuille dans un dossier pour la retrouver plus tard.</p>
+                        <ul>
+                            <li>💾 Clique sur "Fichier" en haut à gauche</li>
+                            <li>💿 Choisis "Enregistrer sous"</li>
+                            <li>📁 Choisis un dossier et donne un nom à ton document</li>
+                            <li>✅ Clique sur "Enregistrer"</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <!-- Partie 3: Mise en forme -->
+                <h3 style="margin: var(--spacing-8) 0 var(--spacing-4); color: var(--color-primary);">Partie 3 : Mise en forme du texte</h3>
+
+                <div class="chapitre-card">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">07</span>
+                        <span class="chapitre-title">Changer la police</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span style="margin-left: auto;">▶</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4>🎯 Objectif</h4>
+                        <p>Changer la police (le style d'écriture) de son texte.</p>
+                        <h4 style="margin-top: var(--spacing-4);">📖 Explication simple</h4>
+                        <p>La police, c'est comme l'écriture : il y a des écritures droites, des écritures penchées, des écritures avec des petites pattes...</p>
+                        <ul>
+                            <li>🖌️ Sélectionne le texte que tu veux changer</li>
+                            <li>📝 Dans le menu, cherche la liste des polices</li>
+                            <li>✨ Essaie "Arial", "Times New Roman", "Comic Sans"</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer l'exercice →</a>
+                    </div>
+                </div>
+
+                <!-- Suite des chapitres... -->
+                <div style="text-align: center; margin-top: var(--spacing-8); padding: var(--spacing-8); background: var(--glass-bg); border-radius: var(--border-radius-xl);">
+                    <p style="font-size: var(--font-size-lg); margin-bottom: var(--spacing-4);">
+                        📚 <strong>45 chapitres</strong> vous attendent pour maîtriser Word de A à Z.
+                    </p>
+                    <a href="inscription.html" class="btn btn-primary btn-large">🚀 Commencer la formation</a>
+                    <p style="font-size: var(--font-size-sm); color: var(--color-gray-400); margin-top: var(--spacing-3);">
+                        Tous les chapitres sont disponibles gratuitement.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz -->
+        <section style="padding: var(--spacing-12) 0; background: var(--color-white);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Quiz</span>
+                    <h2 class="section-title">Testez vos <span class="highlight">connaissances</span></h2>
+                </div>
+                <div class="formations-grid">
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Quiz 1</span>
+                        <h3>Les bases de l'ordinateur</h3>
+                        <p>10 questions pour vérifier que vous avez bien compris les bases.</p>
+                        <div class="exercice-meta">
+                            <span>📝 10 questions</span>
+                            <span>⏱️ 5 min</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-small">Commencer le quiz</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Quiz 2</span>
+                        <h3>Les bases de Word</h3>
+                        <p>10 questions sur la création et l'enregistrement de documents.</p>
+                        <div class="exercice-meta">
+                            <span>📝 10 questions</span>
+                            <span>⏱️ 5 min</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-small">Commencer le quiz</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Quiz 3</span>
+                        <h3>Mise en forme</h3>
+                        <p>10 questions sur la mise en forme du texte.</p>
+                        <div class="exercice-meta">
+                            <span>📝 10 questions</span>
+                            <span>⏱️ 5 min</span>
+                        </div>
+                        <a href="#" class="btn btn-primary btn-small">Commencer le quiz</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script>
+            function toggleChapitre(header) {
+                const card = header.closest('.chapitre-card');
+                const isOpen = card.classList.contains('open');
+                document.querySelectorAll('.chapitre-card.open').forEach(c => c.classList.remove('open'));
+                if (!isOpen) {
+                    card.classList.add('open');
+                }
+            }
+        </script>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Formation Microsoft Word – HARISS Academy</title>
+    <meta name="description" content="Formation complète Microsoft Word de A à Z. Cours pour enfants et adultes avec exercices et quiz interactifs.">
+    <meta name="keywords" content="Microsoft Word, formation Word, apprendre Word, cours Word, traitement de texte">
+    <link rel="canonical" href="https://hariss.fr/formation-word.html">
+    
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#2563EB">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles spécifiques à la formation */
+        .chapitre-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-xl);
+            padding: var(--spacing-6);
+            margin-bottom: var(--spacing-4);
+            transition: all var(--transition-base);
+            cursor: pointer;
+        }
+        .chapitre-card:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-lg);
+        }
+        .chapitre-card.open {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-glow);
+        }
+        .chapitre-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-4);
+            flex-wrap: wrap;
+        }
+        .chapitre-number {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-extrabold);
+            color: var(--color-primary);
+            min-width: 50px;
+        }
+        .chapitre-title {
+            flex: 1;
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-lg);
+        }
+        .chapitre-badge {
+            font-size: var(--font-size-xs);
+            padding: var(--spacing-1) var(--spacing-3);
+            border-radius: var(--border-radius-full);
+            background: var(--color-primary-lighter);
+            color: var(--color-primary);
+            font-weight: var(--font-weight-semibold);
+        }
+        .chapitre-toggle {
+            font-size: var(--font-size-sm);
+            color: var(--color-gray-400);
+            transition: transform var(--transition-base);
+        }
+        .chapitre-card.open .chapitre-toggle {
+            transform: rotate(180deg);
+        }
+        .chapitre-content {
+            display: none;
+            margin-top: var(--spacing-4);
+            padding-top: var(--spacing-4);
+            border-top: 1px solid var(--color-gray-200);
+        }
+        .chapitre-card.open .chapitre-content {
+            display: block;
+            animation: fadeInUp 0.4s ease;
+        }
+        .chapitre-content h4 {
+            color: var(--color-primary);
+            margin: var(--spacing-4) 0 var(--spacing-2);
+            font-size: var(--font-size-base);
+        }
+        .chapitre-content h4:first-of-type {
+            margin-top: 0;
+        }
+        .chapitre-content ul {
+            list-style: disc;
+            padding-left: var(--spacing-6);
+            color: var(--color-gray-600);
+        }
+        .chapitre-content ul li {
+            margin-bottom: var(--spacing-1);
+        }
+        .chapitre-content .btn {
+            margin-top: var(--spacing-4);
+        }
+        .chapitre-content .exemple-box {
+            background: var(--color-gray-50);
+            padding: var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            border-left: 4px solid var(--color-primary);
+            margin: var(--spacing-3) 0;
+        }
+        .chapitre-content .quiz-option {
+            display: block;
+            padding: var(--spacing-2) var(--spacing-4);
+            margin: var(--spacing-1) 0;
+            border-radius: var(--border-radius-md);
+            border: 2px solid var(--color-gray-200);
+            transition: all var(--transition-base);
+        }
+        .chapitre-content .quiz-option.correct {
+            border-color: #22c55e;
+            background: #dcfce7;
+        }
+        .chapitre-content .quiz-option.incorrect {
+            border-color: #ef4444;
+            background: #fee2e2;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--color-gray-200);
+            border-radius: var(--border-radius-full);
+            overflow: hidden;
+            margin: var(--spacing-4) 0;
+        }
+        .progress-bar .progress-fill {
+            height: 100%;
+            background: var(--color-primary-gradient);
+            border-radius: var(--border-radius-full);
+            transition: width 0.5s ease;
+            width: 0%;
+        }
+        .partie-title {
+            color: var(--color-primary);
+            font-size: var(--font-size-2xl);
+            margin: var(--spacing-8) 0 var(--spacing-4);
+            padding-bottom: var(--spacing-2);
+            border-bottom: 3px solid var(--color-primary-lighter);
+        }
+        .chapitre-content .objectif-icon {
+            font-size: var(--font-size-xl);
+            margin-right: var(--spacing-2);
+        }
+        @media (max-width: 768px) {
+            .chapitre-header {
+                flex-wrap: wrap;
+            }
+            .chapitre-number {
+                min-width: 35px;
+                font-size: var(--font-size-xl);
+            }
+            .chapitre-title {
+                font-size: var(--font-size-base);
+            }
+            .chapitre-badge {
+                font-size: var(--font-size-xs);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="HARISS – Accueil">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link active" aria-current="page">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost" aria-label="Se connecter">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary" aria-label="S'inscrire gratuitement">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu mobile">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <!-- Hero -->
+        <section class="hero-section" style="min-height: auto; padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Formation complète</span>
+                    <h1 class="section-title">Microsoft <span class="highlight">Word</span></h1>
+                    <p class="section-description">De débutant à expert, maîtrisez le traitement de texte le plus utilisé au monde. Des cours conçus pour les enfants dès 6 ans.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progression -->
+        <section style="padding: 0 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <div class="glass-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-4);">
+                        <div>
+                            <h3 style="margin-bottom: var(--spacing-1);">📊 Votre progression</h3>
+                            <p style="font-size: var(--font-size-sm); color: var(--color-gray-500);">0% terminé</p>
+                        </div>
+                        <div style="flex: 1; max-width: 400px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%;" id="progressFill"></div>
+                            </div>
+                        </div>
+                        <span style="font-weight: var(--font-weight-semibold); color: var(--color-primary);" id="chapitreCount">0/45 chapitres</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Liste des chapitres -->
+        <section style="padding: var(--spacing-8) 0 var(--spacing-12); background: var(--color-gray-50);">
+            <div class="container">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-4); margin-bottom: var(--spacing-6);">
+                    <h2>📚 Tous les chapitres</h2>
+                    <div style="display: flex; gap: var(--spacing-2);">
+                        <button class="btn btn-small btn-primary" onclick="ouvrirTous()">Ouvrir tout</button>
+                        <button class="btn btn-small btn-secondary" onclick="fermerTous()">Fermer tout</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 1 -->
+                <h3 class="partie-title">Partie 1 : Les bases de l'ordinateur</h3>
+
+                <!-- Chapitre 1 -->
+                <div class="chapitre-card" data-chapitre="1">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">01</span>
+                        <span class="chapitre-title">Qu'est-ce qu'un ordinateur ?</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Comprendre ce qu'est un ordinateur et à quoi il sert.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Un ordinateur, c'est une machine magique qui nous aide à faire plein de choses ! C'est comme un super cerveau électronique. Imagine que tu as un cahier pour écrire, une calculatrice pour compter, un livre pour lire des histoires et une télé pour regarder des vidéos. L'ordinateur fait tout ça en même temps !</p>
+                        <div class="exemple-box">
+                            <strong>💡 Les 4 parties principales :</strong>
+                            <ul>
+                                <li>🖥️ <strong>L'écran</strong> → c'est comme une télé où tu vois tout ce que tu fais</li>
+                                <li>⌨️ <strong>Le clavier</strong> → c'est comme une machine à écrire pour taper des lettres</li>
+                                <li>🖱️ <strong>La souris</strong> → c'est comme ton doigt magique pour cliquer</li>
+                                <li>🧠 <strong>Le processeur</strong> → c'est le cerveau qui réfléchit très très vite</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Regarde autour de toi : combien d'ordinateurs vois-tu dans ta maison ou à l'école ? Demande à tes parents quel ordinateur ils utilisent.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Vrai ou Faux : Un ordinateur sert uniquement à jouer ? <strong>(Réponse : Faux)</strong></li>
+                            <li>Quel est le "cerveau" de l'ordinateur ? <strong>(Réponse : Le processeur)</strong></li>
+                            <li>Cite 3 choses qu'on peut faire avec un ordinateur.</li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> L'écran sert à :</p>
+                            <div class="quiz-option">A) Écrire des lettres</div>
+                            <div class="quiz-option correct">B) Voir ce qu'on fait ✅</div>
+                            <div class="quiz-option">C) Cliquer</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La souris sert à :</p>
+                            <div class="quiz-option correct">A) Cliquer et pointer ✅</div>
+                            <div class="quiz-option">B) Écrire</div>
+                            <div class="quiz-option">C) Allumer l'ordinateur</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Un ordinateur est une machine qui nous aide à écrire, calculer, regarder et jouer. Il a 4 parties principales : l'écran, le clavier, la souris et le processeur.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Un ordinateur sert à faire plein de choses différentes</li>
+                            <li>L'écran montre les informations</li>
+                            <li>Le clavier sert à taper</li>
+                            <li>La souris sert à cliquer</li>
+                            <li>Le processeur est le cerveau de l'ordinateur</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 2 -->
+                <div class="chapitre-card" data-chapitre="2">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">02</span>
+                        <span class="chapitre-title">La souris et le clavier</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à utiliser la souris et le clavier.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La souris et le clavier sont comme les mains de ton ordinateur. Sans eux, l'ordinateur ne peut pas faire ce que tu veux !</p>
+                        <div class="exemple-box">
+                            <strong>La souris :</strong>
+                            <ul>
+                                <li>🖱️ <strong>Clic gauche</strong> → Appuie une fois pour sélectionner</li>
+                                <li>🖱️ <strong>Double-clic</strong> → Appuie deux fois vite pour ouvrir</li>
+                                <li>🖱️ <strong>Clic droit</strong> → Appuie avec le doigt droit pour voir un menu</li>
+                            </ul>
+                            <strong>Le clavier :</strong>
+                            <ul>
+                                <li>⌨️ <strong>Les lettres</strong> → de A à Z pour écrire des mots</li>
+                                <li>⌨️ <strong>Les chiffres</strong> → de 0 à 9 pour écrire des nombres</li>
+                                <li>⌨️ <strong>Espace</strong> → la grande touche pour faire un espace</li>
+                                <li>⌨️ <strong>Entrée</strong> → pour aller à la ligne</li>
+                                <li>⌨️ <strong>Effacer</strong> → pour supprimer une lettre</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Pour écrire ton nom "LUCAS", tu tapes L, U, C, A, S sur le clavier. Pour mettre un espace, tu appuies sur la grande touche Espace.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ouvre un document Word. Écris ton prénom avec le clavier. Essaye d'utiliser la souris pour cliquer à différents endroits.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Quelle touche permet d'aller à la ligne ? <strong>(Entrée)</strong></li>
+                            <li>Combien de fois doit-on cliquer pour ouvrir un fichier ? <strong>(2 fois = double-clic)</strong></li>
+                            <li>Que fait la touche Espace ? <strong>(Elle met un espace entre les mots)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour écrire des lettres, j'utilise :</p>
+                            <div class="quiz-option">A) La souris</div>
+                            <div class="quiz-option correct">B) Le clavier ✅</div>
+                            <div class="quiz-option">C) L'écran</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour faire un espace entre deux mots, j'utilise :</p>
+                            <div class="quiz-option">A) Entrée</div>
+                            <div class="quiz-option correct">B) Espace ✅</div>
+                            <div class="quiz-option">C) Effacer</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>La souris sert à pointer et cliquer. Le clavier sert à écrire des lettres et des chiffres. Ensemble, ils permettent de contrôler l'ordinateur.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>La souris a un clic gauche et un clic droit</li>
+                            <li>Le double-clic ouvre les fichiers</li>
+                            <li>Le clavier a des lettres, des chiffres et des touches spéciales</li>
+                            <li>Espace = faire un espace</li>
+                            <li>Entrée = aller à la ligne</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 3 -->
+                <div class="chapitre-card" data-chapitre="3">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">03</span>
+                        <span class="chapitre-title">L'écran et le bureau Windows</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Découvrir l'écran d'un ordinateur et le bureau Windows.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>L'écran de l'ordinateur, c'est comme une grande fenêtre qui donne sur le monde numérique. Le bureau Windows, c'est ce que tu vois quand l'ordinateur est allumé.</p>
+                        <div class="exemple-box">
+                            <strong>Le bureau, c'est :</strong>
+                            <ul>
+                                <li>Comme un grand tapis où tu poses tout ce que tu fais</li>
+                                <li>Des icônes (petites images) pour ouvrir tes programmes</li>
+                                <li>La barre des tâches en bas (comme une étagère pour ranger)</li>
+                            </ul>
+                            <strong>La barre des tâches :</strong>
+                            <ul>
+                                <li>En bas de l'écran</li>
+                                <li>Le bouton Démarrer (en bas à gauche) = pour ouvrir les programmes</li>
+                                <li>L'heure est affichée en bas à droite</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Quand tu arrives à l'école, tu mets ton cartable sur une table. Le bureau Windows, c'est comme cette table : tu peux y mettre des dossiers (les icônes) et tu as une étagère (la barre des tâches) pour ranger ce que tu utilises.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Allume l'ordinateur. Regarde le bureau. Peux-tu trouver :</p>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Le bouton Démarrer</li>
+                            <li>L'heure</li>
+                            <li>Une icône sur le bureau</li>
+                        </ol>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Où se trouve le bouton Démarrer ? <strong>(En bas à gauche)</strong></li>
+                            <li>À quoi sert la barre des tâches ? <strong>(À ouvrir des programmes et voir l'heure)</strong></li>
+                            <li>Comment s'appellent les petites images sur le bureau ? <strong>(Des icônes)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le bureau Windows est :</p>
+                            <div class="quiz-option correct">A) Le premier écran qu'on voit ✅</div>
+                            <div class="quiz-option">B) Un programme de dessin</div>
+                            <div class="quiz-option">C) Un jeu vidéo</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La barre des tâches se trouve :</p>
+                            <div class="quiz-option">A) En haut de l'écran</div>
+                            <div class="quiz-option correct">B) En bas de l'écran ✅</div>
+                            <div class="quiz-option">C) Au milieu de l'écran</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Le bureau est l'écran principal de Windows. Il contient des icônes et une barre des tâches en bas avec le bouton Démarrer.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Le bureau est la première chose qu'on voit</li>
+                            <li>Les icônes sont des raccourcis vers les programmes</li>
+                            <li>La barre des tâches est en bas de l'écran</li>
+                            <li>Le bouton Démarrer est en bas à gauche</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 4 -->
+                <div class="chapitre-card" data-chapitre="4">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">04</span>
+                        <span class="chapitre-title">Ouvrir Microsoft Word</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à ouvrir Microsoft Word.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Microsoft Word, c'est un programme pour écrire des textes. C'est comme un cahier numérique où tu peux écrire, effacer et même mettre des images !</p>
+                        <div class="exemple-box">
+                            <strong>Comment ouvrir Word :</strong>
+                            <p><strong>Méthode 1 : Le bouton Démarrer</strong></p>
+                            <ul>
+                                <li>Clique sur le bouton Démarrer (en bas à gauche)</li>
+                                <li>Cherche "Word" dans la liste</li>
+                                <li>Clique sur l'icône W bleue</li>
+                            </ul>
+                            <p><strong>Méthode 2 : Le bureau</strong></p>
+                            <ul>
+                                <li>Si tu vois l'icône W bleue sur ton bureau</li>
+                                <li>Double-clique dessus</li>
+                            </ul>
+                            <p><strong>Méthode 3 : La recherche</strong></p>
+                            <ul>
+                                <li>Tape "Word" dans la barre de recherche</li>
+                                <li>Clique sur le résultat</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>C'est comme ouvrir ton cahier de français : tu vas dans ton cartable (bouton Démarrer), tu cherches ton cahier (Word), tu l'ouvres (clic) et tu commences à écrire !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Essaie d'ouvrir Word tout seul ! Utilise l'une des trois méthodes.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Cite deux façons d'ouvrir Word.</li>
+                            <li>Quelle est la couleur de l'icône de Word ? <strong>(Bleue)</strong></li>
+                            <li>Où se trouve le bouton Démarrer ? <strong>(En bas à gauche)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> L'icône de Word est :</p>
+                            <div class="quiz-option">A) Une feuille verte</div>
+                            <div class="quiz-option correct">B) Un W bleu ✅</div>
+                            <div class="quiz-option">C) Un carré rouge</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Le bouton Démarrer se trouve :</p>
+                            <div class="quiz-option correct">A) En bas à gauche ✅</div>
+                            <div class="quiz-option">B) En haut à droite</div>
+                            <div class="quiz-option">C) Au milieu de l'écran</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Pour ouvrir Word, on utilise le bouton Démarrer ou on double-clique sur l'icône. Word est un programme pour écrire des textes.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Word sert à écrire des documents</li>
+                            <li>L'icône est un W bleu</li>
+                            <li>On l'ouvre avec le bouton Démarrer</li>
+                            <li>Ou avec un double-clic sur le bureau</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 5 -->
+                <div class="chapitre-card" data-chapitre="5">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">05</span>
+                        <span class="chapitre-title">Créer un document</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à créer son premier document Word.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Quand tu ouvres Word, tu vois une grande page blanche. C'est comme une feuille de papier vierge qui t'attend ! Cette page blanche s'appelle un "document".</p>
+                        <div class="exemple-box">
+                            <strong>Comment créer un nouveau document :</strong>
+                            <ul>
+                                <li>Ouvre Word</li>
+                                <li>Clique sur "Document vierge"</li>
+                                <li>Une page blanche s'ouvre</li>
+                                <li>Commence à écrire !</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>C'est comme prendre une nouvelle feuille de papier dans ton cahier. La page est blanche et propre, prête à accueillir tes mots.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ouvre un nouveau document Word et écris ton prénom et la date.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Qu'est-ce qu'un document Word ? <strong>(Un fichier où on écrit du texte)</strong></li>
+                            <li>Comment créer un nouveau document ? <strong>(Cliquer sur "Document vierge")</strong></li>
+                            <li>Que vois-tu quand tu ouvres un nouveau document ? <strong>(Une page blanche)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Un document vierge est :</p>
+                            <div class="quiz-option">A) Une page déjà remplie</div>
+                            <div class="quiz-option correct">B) Une page blanche ✅</div>
+                            <div class="quiz-option">C) Une image</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour créer un document, je clique sur :</p>
+                            <div class="quiz-option correct">A) Document vierge ✅</div>
+                            <div class="quiz-option">B) Document rempli</div>
+                            <div class="quiz-option">C) Document coloré</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Un document Word est une page blanche où tu peux écrire. Pour en créer un nouveau, clique sur "Document vierge".</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Un document est une page blanche</li>
+                            <li>On peut écrire dedans</li>
+                            <li>"Document vierge" crée un nouveau document</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 6 -->
+                <div class="chapitre-card" data-chapitre="6">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">06</span>
+                        <span class="chapitre-title">Enregistrer un document</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à enregistrer un document pour ne pas perdre son travail.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Enregistrer un document, c'est comme ranger ta feuille dans un classeur pour ne pas la perdre. Quand tu enregistres, l'ordinateur garde ton travail en sécurité.</p>
+                        <div class="exemple-box">
+                            <strong>Comment enregistrer :</strong>
+                            <ul>
+                                <li>Clique sur "Fichier" en haut à gauche</li>
+                                <li>Clique sur "Enregistrer sous"</li>
+                                <li>Choisis un dossier (comme "Mes documents")</li>
+                                <li>Donne un nom à ton fichier (ex: "Ma première lettre")</li>
+                                <li>Clique sur "Enregistrer"</li>
+                            </ul>
+                            <p><strong>Raccourci clavier :</strong> Ctrl + S</p>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Imagine que tu dessines un beau dessin. Si tu ne le ranges pas dans ton cartable, tu risques de le perdre. Enregistrer, c'est ranger ton dessin pour le retrouver plus tard.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris une phrase dans Word et enregistre ton document avec le nom "Mon premier document".</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi sert le bouton "Enregistrer" ? <strong>(À garder le document)</strong></li>
+                            <li>Quelle touche du clavier permet d'enregistrer rapidement ? <strong>(Ctrl + S)</strong></li>
+                            <li>Que se passe-t-il si on n'enregistre pas ? <strong>(On peut perdre son travail)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le raccourci pour enregistrer est :</p>
+                            <div class="quiz-option">A) Ctrl + E</div>
+                            <div class="quiz-option correct">B) Ctrl + S ✅</div>
+                            <div class="quiz-option">C) Ctrl + R</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Enregistrer un document permet de :</p>
+                            <div class="quiz-option">A) Le supprimer</div>
+                            <div class="quiz-option correct">B) Le garder pour plus tard ✅</div>
+                            <div class="quiz-option">C) Le changer de couleur</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Enregistrer permet de garder son travail. On clique sur "Fichier" puis "Enregistrer sous" ou on utilise le raccourci Ctrl + S.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Enregistrer = garder son travail</li>
+                            <li>Ctrl + S = enregistrer rapidement</li>
+                            <li>Donner un nom au fichier</li>
+                            <li>Choisir un dossier pour ranger</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 7 -->
+                <div class="chapitre-card" data-chapitre="7">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">07</span>
+                        <span class="chapitre-title">Ouvrir un document existant</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à ouvrir un document que tu as déjà enregistré.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Ouvrir un document, c'est comme sortir une feuille de ton classeur pour la relire ou la modifier.</p>
+                        <div class="exemple-box">
+                            <strong>Comment ouvrir un document :</strong>
+                            <ul>
+                                <li>Ouvre Word</li>
+                                <li>Clique sur "Fichier"</li>
+                                <li>Clique sur "Ouvrir"</li>
+                                <li>Cherche ton fichier dans les dossiers</li>
+                                <li>Clique sur le fichier et sur "Ouvrir"</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as écrit une lettre hier et tu veux la terminer aujourd'hui. Tu ouvres Word, tu cherches ta lettre dans tes dossiers et tu la retrouves exactement comme tu l'avais laissée.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ouvre le document que tu as enregistré au chapitre précédent. Ajoute une nouvelle phrase.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Où se trouve le bouton "Ouvrir" ? <strong>(Dans le menu Fichier)</strong></li>
+                            <li>Que faut-il faire pour ouvrir un document ? <strong>(Chercher le fichier et cliquer dessus)</strong></li>
+                            <li>Peut-on modifier un document qu'on a ouvert ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour ouvrir un document existant, je clique sur :</p>
+                            <div class="quiz-option">A) Nouveau</div>
+                            <div class="quiz-option correct">B) Ouvrir ✅</div>
+                            <div class="quiz-option">C) Enregistrer</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Un document qu'on ouvre :</p>
+                            <div class="quiz-option">A) S'efface tout seul</div>
+                            <div class="quiz-option correct">B) Peut être modifié ✅</div>
+                            <div class="quiz-option">C) Ne peut pas être modifié</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Pour ouvrir un document qu'on a déjà enregistré, on va dans "Fichier" puis "Ouvrir" et on choisit son fichier.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Ouvrir = retrouver un document existant</li>
+                            <li>Menu Fichier → Ouvrir</li>
+                            <li>Choisir le fichier dans les dossiers</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 8 -->
+                <div class="chapitre-card" data-chapitre="8">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">08</span>
+                        <span class="chapitre-title">Modifier un texte (ajouter/supprimer)</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à modifier un texte en ajoutant ou supprimant des mots.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Modifier un texte, c'est comme écrire avec un crayon à papier : tu peux ajouter des mots, en enlever ou changer des phrases.</p>
+                        <div class="exemple-box">
+                            <strong>Comment ajouter du texte :</strong>
+                            <ul>
+                                <li>Clique à l'endroit où tu veux écrire</li>
+                                <li>Un curseur clignotant apparaît</li>
+                                <li>Tape ton texte au clavier</li>
+                            </ul>
+                            <strong>Comment supprimer du texte :</strong>
+                            <ul>
+                                <li>Place le curseur après la lettre à supprimer</li>
+                                <li>Appuie sur la touche "Effacer" (Backspace)</li>
+                                <li>Ou place le curseur avant la lettre et appuie sur "Suppr"</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu écris "Je m'appelle Lucas" mais tu t'es trompé, tu t'appelles Léo. Tu effaces "ucas" et tu écris "éo" → "Je m'appelle Léo".</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris une phrase de 5 mots. Puis ajoute 2 mots et supprime 1 mot.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Comment ajouter du texte ? <strong>(Cliquer à l'endroit et taper)</strong></li>
+                            <li>Quelle touche permet d'effacer ? <strong>(Effacer/Backspace)</strong></li>
+                            <li>À quoi sert le curseur clignotant ? <strong>(À montrer où on va écrire)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour ajouter du texte, je :</p>
+                            <div class="quiz-option correct">A) Clique et tape ✅</div>
+                            <div class="quiz-option">B) Double-clique</div>
+                            <div class="quiz-option">C) Clique droit</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La touche Effacer sert à :</p>
+                            <div class="quiz-option">A) Ajouter du texte</div>
+                            <div class="quiz-option correct">B) Supprimer du texte ✅</div>
+                            <div class="quiz-option">C) Copier du texte</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On modifie un texte en cliquant à l'endroit voulu et en tapant. On supprime avec la touche Effacer.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Cliquer = placer le curseur</li>
+                            <li>Taper = ajouter du texte</li>
+                            <li>Effacer = supprimer du texte</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 9 -->
+                <div class="chapitre-card" data-chapitre="9">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">09</span>
+                        <span class="chapitre-title">Copier et coller</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à copier et coller du texte pour gagner du temps.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Copier-coller, c'est comme avoir un photocopieur magique. Tu peux prendre un morceau de texte et le dupliquer ailleurs sans le retaper.</p>
+                        <div class="exemple-box">
+                            <strong>Comment copier-coller :</strong>
+                            <ul>
+                                <li>Sélectionne le texte avec la souris</li>
+                                <li>Clique droit → "Copier" (ou Ctrl + C)</li>
+                                <li>Va à l'endroit où tu veux le mettre</li>
+                                <li>Clique droit → "Coller" (ou Ctrl + V)</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as écrit "Bonjour" et tu veux l'écrire 3 fois. Au lieu de retaper "Bonjour" 3 fois, tu le copies une fois et tu le colles 2 fois.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris "J'apprends Word". Copie ce texte et colle-le 3 fois en dessous.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Quelle touche permet de copier ? <strong>(Ctrl + C)</strong></li>
+                            <li>Quelle touche permet de coller ? <strong>(Ctrl + V)</strong></li>
+                            <li>Que faut-il faire avant de copier ? <strong>(Sélectionner le texte)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le raccourci pour copier est :</p>
+                            <div class="quiz-option correct">A) Ctrl + C ✅</div>
+                            <div class="quiz-option">B) Ctrl + V</div>
+                            <div class="quiz-option">C) Ctrl + X</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Le raccourci pour coller est :</p>
+                            <div class="quiz-option">A) Ctrl + C</div>
+                            <div class="quiz-option correct">B) Ctrl + V ✅</div>
+                            <div class="quiz-option">C) Ctrl + X</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Copier-coller permet de dupliquer du texte. Copier = Ctrl + C. Coller = Ctrl + V.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Sélectionner le texte avant de copier</li>
+                            <li>Ctrl + C = Copier</li>
+                            <li>Ctrl + V = Coller</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 10 -->
+                <div class="chapitre-card" data-chapitre="10">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">10</span>
+                        <span class="chapitre-title">Couper et coller</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à couper et coller pour déplacer du texte.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Couper-coller, c'est comme prendre un morceau de texte et le déplacer ailleurs. C'est différent de copier-car le texte original disparaît.</p>
+                        <div class="exemple-box">
+                            <strong>Comment couper-coller :</strong>
+                            <ul>
+                                <li>Sélectionne le texte avec la souris</li>
+                                <li>Clique droit → "Couper" (ou Ctrl + X)</li>
+                                <li>Va à l'endroit où tu veux le mettre</li>
+                                <li>Clique droit → "Coller" (ou Ctrl + V)</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as écrit "Je mange une pomme" mais tu veux dire "Je mange une pomme rouge". Tu découpes "une pomme" et tu le colles ailleurs.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris "Le chat court vite". Coupe "court" et colle-le après "Le chat".</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Quelle touche permet de couper ? <strong>(Ctrl + X)</strong></li>
+                            <li>Quelle est la différence entre couper et copier ? <strong>(Couper supprime l'original)</strong></li>
+                            <li>Peut-on couper plusieurs mots à la fois ? <strong>(Oui, en les sélectionnant)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le raccourci pour couper est :</p>
+                            <div class="quiz-option">A) Ctrl + C</div>
+                            <div class="quiz-option correct">B) Ctrl + X ✅</div>
+                            <div class="quiz-option">C) Ctrl + V</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Couper un texte signifie :</p>
+                            <div class="quiz-option">A) Le supprimer définitivement</div>
+                            <div class="quiz-option correct">B) Le déplacer ailleurs ✅</div>
+                            <div class="quiz-option">C) Le dupliquer</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Couper-coller permet de déplacer du texte. Couper = Ctrl + X. Le texte original disparaît.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Couper = enlever le texte</li>
+                            <li>Ctrl + X = Couper</li>
+                            <li>Le texte réapparaît quand on colle</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 11 -->
+                <div class="chapitre-card" data-chapitre="11">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">11</span>
+                        <span class="chapitre-title">Annuler et rétablir</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à annuler une action ou la rétablir.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Annuler, c'est comme avoir une gomme magique qui efface ta dernière action. Rétablir, c'est comme rappeler ce que tu as effacé.</p>
+                        <div class="exemple-box">
+                            <p><strong>Annuler :</strong> Ctrl + Z</p>
+                            <p><strong>Rétablir :</strong> Ctrl + Y</p>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as effacé un mot par erreur. Tu appuies sur Ctrl + Z et le mot réapparaît ! Si tu changes d'avis, Ctrl + Y le refait disparaître.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris un mot. Efface-le. Utilise Ctrl + Z pour le faire réapparaître. Utilise Ctrl + Y pour le refaire disparaître.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait la touche Ctrl + Z ? <strong>(Annuler)</strong></li>
+                            <li>Que fait la touche Ctrl + Y ? <strong>(Rétablir)</strong></li>
+                            <li>Peut-on annuler plusieurs fois ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Annuler, c'est :</p>
+                            <div class="quiz-option correct">A) Ctrl + Z ✅</div>
+                            <div class="quiz-option">B) Ctrl + Y</div>
+                            <div class="quiz-option">C) Ctrl + A</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Rétablir, c'est :</p>
+                            <div class="quiz-option">A) Ctrl + Z</div>
+                            <div class="quiz-option correct">B) Ctrl + Y ✅</div>
+                            <div class="quiz-option">C) Ctrl + A</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Ctrl + Z annule la dernière action. Ctrl + Y la rétablit. C'est comme une gomme magique !</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Ctrl + Z = Annuler</li>
+                            <li>Ctrl + Y = Rétablir</li>
+                            <li>On peut annuler plusieurs fois</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 2 -->
+                <h3 class="partie-title">Partie 2 : La mise en forme du texte</h3>
+
+                <!-- Chapitre 12 -->
+                <div class="chapitre-card" data-chapitre="12">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">12</span>
+                        <span class="chapitre-title">Changer la police</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à changer la police (le style d'écriture).</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La police, c'est le style d'écriture. C'est comme choisir entre une écriture en lettres attachées ou en lettres bâtons.</p>
+                        <div class="exemple-box">
+                            <strong>Comment changer la police :</strong>
+                            <ul>
+                                <li>Sélectionne le texte</li>
+                                <li>Dans le menu, cherche la liste des polices (par défaut : Calibri)</li>
+                                <li>Clique sur la flèche et choisis une police</li>
+                                <li>Essaie Arial, Times New Roman, Comic Sans MS</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>C'est comme choisir son stylo : un stylo plume écrit fin, un feutre écrit épais. Chaque police écrit différemment.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris ton nom. Change la police 3 fois différentes.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi sert la police ? <strong>(À changer le style d'écriture)</strong></li>
+                            <li>Quelle est la police par défaut dans Word ? <strong>(Calibri)</strong></li>
+                            <li>Peut-on changer la police après avoir écrit ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> La police par défaut dans Word est :</p>
+                            <div class="quiz-option">A) Arial</div>
+                            <div class="quiz-option correct">B) Calibri ✅</div>
+                            <div class="quiz-option">C) Times New Roman</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Changer la police permet de :</p>
+                            <div class="quiz-option">A) Changer la couleur</div>
+                            <div class="quiz-option correct">B) Changer le style d'écriture ✅</div>
+                            <div class="quiz-option">C) Changer la taille</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>La police est le style d'écriture. On la change dans le menu des polices. La police par défaut est Calibri.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Police = style d'écriture</li>
+                            <li>Calibri est la police par défaut</li>
+                            <li>Sélectionner le texte avant de changer</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 13 -->
+                <div class="chapitre-card" data-chapitre="13">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">13</span>
+                        <span class="chapitre-title">Changer la taille du texte</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à changer la taille des lettres.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La taille des lettres, c'est comme choisir entre écrire petit ou grand. Plus le nombre est grand, plus les lettres sont grosses.</p>
+                        <div class="exemple-box">
+                            <strong>Comment changer la taille :</strong>
+                            <ul>
+                                <li>Sélectionne le texte</li>
+                                <li>Dans le menu, trouve le nombre de la taille (par défaut : 11)</li>
+                                <li>Clique sur la flèche et choisis une taille</li>
+                                <li>Essaie 12, 16, 20, 24, 36, 48, 72</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>C'est comme un titre de livre qui est écrit en grand, alors que le texte à l'intérieur est écrit plus petit.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris "HARISS". Mets le mot en taille 72, puis en taille 12.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que signifie une taille plus grande ? <strong>(Les lettres sont plus grosses)</strong></li>
+                            <li>Quelle est la taille par défaut dans Word ? <strong>(11)</strong></li>
+                            <li>Peut-on changer la taille du texte déjà écrit ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> La taille par défaut dans Word est :</p>
+                            <div class="quiz-option">A) 10</div>
+                            <div class="quiz-option correct">B) 11 ✅</div>
+                            <div class="quiz-option">C) 12</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Une taille de 72 signifie :</p>
+                            <div class="quiz-option">A) Des lettres très petites</div>
+                            <div class="quiz-option correct">B) Des lettres très grandes ✅</div>
+                            <div class="quiz-option">C) Des lettres normales</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>La taille des lettres se change dans le menu des tailles. Plus le nombre est grand, plus les lettres sont grosses.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Taille 11 = taille par défaut</li>
+                            <li>Plus le nombre est grand, plus les lettres sont grosses</li>
+                            <li>Sélectionner le texte avant de changer</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 14 -->
+                <div class="chapitre-card" data-chapitre="14">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">14</span>
+                        <span class="chapitre-title">Mettre en gras, italique, souligné</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à mettre un texte en gras, italique ou souligné.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Ces trois outils permettent de mettre en valeur ton texte :</p>
+                        <div class="exemple-box">
+                            <ul>
+                                <li><strong>Gras</strong> → le texte est plus foncé et plus épais (Ctrl + B)</li>
+                                <li><em>Italique</em> → le texte est penché (Ctrl + I)</li>
+                                <li><u>Souligné</u> → le texte a une ligne en dessous (Ctrl + U)</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <ul>
+                            <li><strong>Gras</strong> : c'est comme parler plus fort</li>
+                            <li><em>Italique</em> : c'est comme parler avec une voix différente</li>
+                            <li><u>Souligné</u> : c'est comme souligner du doigt un mot important</li>
+                        </ul>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris "Word est génial". Mets "Word" en gras, "est" en italique et "génial" souligné.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait le gras ? <strong>(Rend le texte plus épais)</strong></li>
+                            <li>Que fait l'italique ? <strong>(Penche le texte)</strong></li>
+                            <li>Que fait le souligné ? <strong>(Met une ligne sous le texte)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le raccourci pour le gras est :</p>
+                            <div class="quiz-option">A) Ctrl + G</div>
+                            <div class="quiz-option correct">B) Ctrl + B ✅</div>
+                            <div class="quiz-option">C) Ctrl + I</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Le raccourci pour l'italique est :</p>
+                            <div class="quiz-option correct">A) Ctrl + I ✅</div>
+                            <div class="quiz-option">B) Ctrl + B</div>
+                            <div class="quiz-option">C) Ctrl + U</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Le gras (Ctrl+B), l'italique (Ctrl+I) et le souligné (Ctrl+U) permettent de mettre des mots en valeur.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Gras = plus épais</li>
+                            <li>Italique = penché</li>
+                            <li>Souligné = ligne en dessous</li>
+                            <li>Sélectionner avant d'appliquer</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 15 -->
+                <div class="chapitre-card" data-chapitre="15">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">15</span>
+                        <span class="chapitre-title">Changer la couleur du texte</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à changer la couleur du texte.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Changer la couleur, c'est comme utiliser des feutres de différentes couleurs pour écrire.</p>
+                        <div class="exemple-box">
+                            <strong>Comment changer la couleur :</strong>
+                            <ul>
+                                <li>Sélectionne le texte</li>
+                                <li>Clique sur le bouton "Couleur de police" (un A avec une barre de couleur)</li>
+                                <li>Choisis une couleur dans la palette</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu écris les titres en bleu, les mots importants en rouge et le reste en noir. Comme dans un livre coloré.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris "Le ciel est bleu". Mets "ciel" en bleu, "bleu" en rouge.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Où se trouve le bouton pour changer la couleur ? <strong>(Dans le menu Accueil, un A coloré)</strong></li>
+                            <li>Peut-on mettre plusieurs couleurs dans le même document ? <strong>(Oui)</strong></li>
+                            <li>Quelle est la couleur par défaut ? <strong>(Noir)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Changer la couleur du texte permet de :</p>
+                            <div class="quiz-option">A) Changer la police</div>
+                            <div class="quiz-option correct">B) Rendre le texte plus visible ✅</div>
+                            <div class="quiz-option">C) Changer la taille</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La couleur par défaut dans Word est :</p>
+                            <div class="quiz-option">A) Bleu</div>
+                            <div class="quiz-option correct">B) Noir ✅</div>
+                            <div class="quiz-option">C) Rouge</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On change la couleur du texte avec le bouton "Couleur de police". La couleur par défaut est le noir.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Bouton A coloré = changer la couleur</li>
+                            <li>Noir = couleur par défaut</li>
+                            <li>Sélectionner le texte avant</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 16 -->
+                <div class="chapitre-card" data-chapitre="16">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">16</span>
+                        <span class="chapitre-title">Aligner le texte</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à aligner le texte à gauche, au centre ou à droite.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Aligner le texte, c'est choisir où le texte se place sur la page.</p>
+                        <div class="exemple-box">
+                            <strong>Les 4 alignements :</strong>
+                            <ul>
+                                <li><strong>Gauche</strong> → le texte commence à gauche (normal)</li>
+                                <li><strong>Centré</strong> → le texte est au milieu</li>
+                                <li><strong>Droite</strong> → le texte finit à droite</li>
+                                <li><strong>Justifié</strong> → le texte remplit toute la largeur</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <ul>
+                            <li><strong>Gauche</strong> : comme un livre normal</li>
+                            <li><strong>Centré</strong> : comme le titre d'un livre</li>
+                            <li><strong>Droite</strong> : comme les dates sur une lettre</li>
+                            <li><strong>Justifié</strong> : comme dans un journal</li>
+                        </ul>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris un titre au centre, une date à droite et un texte à gauche.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>L'alignement par défaut est... <strong>(Gauche)</strong></li>
+                            <li>Comment aligner au centre ? <strong>(Cliquer sur le bouton centre)</strong></li>
+                            <li>À quoi sert le justifié ? <strong>(À remplir toute la largeur)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour un titre, on utilise souvent :</p>
+                            <div class="quiz-option">A) Gauche</div>
+                            <div class="quiz-option correct">B) Centré ✅</div>
+                            <div class="quiz-option">C) Justifié</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> L'alignement par défaut est :</p>
+                            <div class="quiz-option correct">A) Gauche ✅</div>
+                            <div class="quiz-option">B) Centré</div>
+                            <div class="quiz-option">C) Droite</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>L'alignement permet de placer le texte sur la page. Les 4 options sont : gauche, centré, droite et justifié.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Gauche = par défaut</li>
+                            <li>Centré = pour les titres</li>
+                            <li>Droite = pour les dates</li>
+                            <li>Justifié = comme les journaux</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 17 -->
+                <div class="chapitre-card" data-chapitre="17">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">17</span>
+                        <span class="chapitre-title">L'interligne</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à modifier l'espace entre les lignes.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>L'interligne, c'est l'espace entre deux lignes de texte. C'est comme l'espace entre les lignes d'un cahier.</p>
+                        <div class="exemple-box">
+                            <strong>Comment changer l'interligne :</strong>
+                            <ul>
+                                <li>Sélectionne le texte</li>
+                                <li>Clique sur l'icône "Interligne" (flèches vers le haut et le bas)</li>
+                                <li>Choisis 1.0, 1.5 ou 2.0</li>
+                            </ul>
+                            <strong>Les options :</strong>
+                            <ul>
+                                <li><strong>Interligne 1.0</strong> : comme un cahier serré</li>
+                                <li><strong>Interligne 1.5</strong> : comme un cahier normal</li>
+                                <li><strong>Interligne 2.0</strong> : comme un cahier avec une ligne sur deux</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris 5 lignes de texte. Change l'interligne de 1.0 à 2.0 et regarde la différence.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Qu'est-ce que l'interligne ? <strong>(L'espace entre les lignes)</strong></li>
+                            <li>Quel interligne est le plus grand ? <strong>(2.0)</strong></li>
+                            <li>L'interligne par défaut est... <strong>(1.0 ou 1.15)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> L'interligne 2.0 signifie :</p>
+                            <div class="quiz-option">A) Un espace très petit</div>
+                            <div class="quiz-option">B) Un espace moyen</div>
+                            <div class="quiz-option correct">C) Un espace très grand ✅</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Changer l'interligne permet de :</p>
+                            <div class="quiz-option">A) Changer la couleur</div>
+                            <div class="quiz-option correct">B) Espacer les lignes ✅</div>
+                            <div class="quiz-option">C) Changer la police</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>L'interligne est l'espace entre les lignes. On choisit entre 1.0, 1.5 et 2.0.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Interligne = espace entre les lignes</li>
+                            <li>1.0 = serré, 2.0 = large</li>
+                            <li>Modifier pour rendre le texte plus lisible</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 18 -->
+                <div class="chapitre-card" data-chapitre="18">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">18</span>
+                        <span class="chapitre-title">Les listes à puces</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à créer des listes avec des puces.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Les listes à puces, c'est comme faire une liste de courses avec des petits points devant chaque élément.</p>
+                        <div class="exemple-box">
+                            <strong>Comment faire :</strong>
+                            <ul>
+                                <li>Sélectionne le texte ou place le curseur</li>
+                                <li>Clique sur l'icône "Puces" (points)</li>
+                                <li>Chaque nouvelle ligne a une puce</li>
+                            </ul>
+                            <strong>Exemple :</strong>
+                            <ul>
+                                <li>• Pommes</li>
+                                <li>• Bananes</li>
+                                <li>• Oranges</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée une liste de 5 fruits avec des puces.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi servent les puces ? <strong>(À faire des listes)</strong></li>
+                            <li>Comment créer une liste à puces ? <strong>(Cliquer sur l'icône puces)</strong></li>
+                            <li>Peut-on changer la forme des puces ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Les puces sont utilisées pour :</p>
+                            <div class="quiz-option">A) Écrire des titres</div>
+                            <div class="quiz-option correct">B) Faire des listes ✅</div>
+                            <div class="quiz-option">C) Souligner du texte</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour créer une liste à puces, je clique sur :</p>
+                            <div class="quiz-option correct">A) L'icône points ✅</div>
+                            <div class="quiz-option">B) L'icône chiffres</div>
+                            <div class="quiz-option">C) L'icône souligné</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Les listes à puces permettent de présenter des éléments de manière organisée avec des points.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Puces = points devant chaque élément</li>
+                            <li>Idéal pour les listes</li>
+                            <li>Changer de ligne = nouvelle puce</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 19 -->
+                <div class="chapitre-card" data-chapitre="19">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">19</span>
+                        <span class="chapitre-title">Les listes numérotées</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à créer des listes numérotées.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Les listes numérotées, c'est comme faire une liste où chaque élément a un numéro. C'est parfait pour les étapes.</p>
+                        <div class="exemple-box">
+                            <strong>Comment faire :</strong>
+                            <ul>
+                                <li>Sélectionne le texte ou place le curseur</li>
+                                <li>Clique sur l'icône "Numérotation" (1. 2. 3.)</li>
+                                <li>Chaque nouvelle ligne a un numéro</li>
+                            </ul>
+                            <strong>Exemple :</strong>
+                            <ol style="list-style: decimal; padding-left: var(--spacing-6);">
+                                <li>Allume l'ordinateur</li>
+                                <li>Ouvre Word</li>
+                                <li>Commence à écrire</li>
+                            </ol>
+                        </div>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée une liste numérotée de 5 étapes pour préparer un sandwich.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi servent les numéros ? <strong>(À montrer l'ordre)</strong></li>
+                            <li>Quelle est la différence avec les puces ? <strong>(Les puces n'ont pas d'ordre)</strong></li>
+                            <li>Les numéros changent-ils automatiquement ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Les listes numérotées sont pour :</p>
+                            <div class="quiz-option correct">A) Montrer un ordre ✅</div>
+                            <div class="quiz-option">B) Montrer des couleurs</div>
+                            <div class="quiz-option">C) Montrer des images</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour créer une liste numérotée, je clique sur :</p>
+                            <div class="quiz-option correct">A) 1. 2. 3. ✅</div>
+                            <div class="quiz-option">B) • • •</div>
+                            <div class="quiz-option">C) A B C</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Les listes numérotées montrent un ordre. Chaque élément a un numéro qui augmente.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Numéros = montrer l'ordre</li>
+                            <li>1, 2, 3, 4...</li>
+                            <li>Les numéros s'incrémentent automatiquement</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 3 : Les tableaux et images -->
+                <h3 class="partie-title">Partie 3 : Les tableaux et images</h3>
+
+                <!-- Chapitre 20 -->
+                <div class="chapitre-card" data-chapitre="20">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">20</span>
+                        <span class="chapitre-title">Créer un tableau</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à créer un tableau pour organiser des informations.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Un tableau, c'est comme une grille avec des cases. C'est parfait pour organiser des informations en lignes et colonnes.</p>
+                        <div class="exemple-box">
+                            <strong>Comment créer un tableau :</strong>
+                            <ul>
+                                <li>Va dans le menu "Insertion"</li>
+                                <li>Clique sur "Tableau"</li>
+                                <li>Fais glisser la souris pour choisir le nombre de lignes et colonnes</li>
+                                <li>Clique pour créer le tableau</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Un tableau est comme une grille de mots croisés ou comme un emploi du temps.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée un tableau de 3 colonnes et 4 lignes pour un emploi du temps.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Combien de colonnes as-tu choisies ?</li>
+                            <li>Combien de lignes as-tu choisies ?</li>
+                            <li>Où se trouve le bouton "Tableau" ? <strong>(Dans Insertion)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Un tableau est composé de :</p>
+                            <div class="quiz-option correct">A) Lignes et colonnes ✅</div>
+                            <div class="quiz-option">B) Puces et numéros</div>
+                            <div class="quiz-option">C) Images et formes</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour créer un tableau, je vais dans :</p>
+                            <div class="quiz-option">A) Accueil</div>
+                            <div class="quiz-option correct">B) Insertion ✅</div>
+                            <div class="quiz-option">C) Révision</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Un tableau est une grille de lignes et colonnes. On le crée dans le menu Insertion.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Tableau = grille de cases</li>
+                            <li>Insertion → Tableau</li>
+                            <li>Lignes et colonnes</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 21 -->
+                <div class="chapitre-card" data-chapitre="21">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">21</span>
+                        <span class="chapitre-title">Modifier un tableau</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à modifier un tableau : ajouter/supprimer des lignes et colonnes.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Modifier un tableau, c'est comme agrandir ou réduire ta grille de jeu. Tu peux ajouter des cases ou en enlever.</p>
+                        <div class="exemple-box">
+                            <strong>Comment modifier :</strong>
+                            <ul>
+                                <li>Clique dans le tableau</li>
+                                <li>Clique droit pour voir le menu</li>
+                                <li>Choisis "Insérer" ou "Supprimer"</li>
+                                <li>Choisis ligne ou colonne</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as un tableau de l'emploi du temps. Tu veux ajouter un cours le lundi : tu ajoutes une ligne.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée un tableau 3x3. Ajoute une ligne et une colonne.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Comment ajouter une ligne ? <strong>(Clic droit → Insérer ligne)</strong></li>
+                            <li>Comment supprimer une colonne ? <strong>(Clic droit → Supprimer colonne)</strong></li>
+                            <li>Peut-on modifier la largeur des colonnes ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour ajouter une ligne, je fais :</p>
+                            <div class="quiz-option correct">A) Clic droit → Insérer ligne ✅</div>
+                            <div class="quiz-option">B) Clic droit → Supprimer ligne</div>
+                            <div class="quiz-option">C) Clic gauche → Insérer ligne</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Supprimer une colonne signifie :</p>
+                            <div class="quiz-option correct">A) Effacer une colonne ✅</div>
+                            <div class="quiz-option">B) Ajouter une colonne</div>
+                            <div class="quiz-option">C) Changer une colonne</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On modifie un tableau en ajoutant ou supprimant des lignes et colonnes avec le clic droit.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Clic droit dans le tableau</li>
+                            <li>Insérer = ajouter</li>
+                            <li>Supprimer = enlever</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 22 -->
+                <div class="chapitre-card" data-chapitre="22">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">22</span>
+                        <span class="chapitre-title">Insérer une image</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à insérer une image dans un document.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Insérer une image, c'est comme coller une photo dans ton cahier. Tu peux mettre des images pour illustrer ton texte.</p>
+                        <div class="exemple-box">
+                            <strong>Comment insérer une image :</strong>
+                            <ul>
+                                <li>Va dans le menu "Insertion"</li>
+                                <li>Clique sur "Images"</li>
+                                <li>Choisis "Cet appareil"</li>
+                                <li>Trouve ton image sur l'ordinateur</li>
+                                <li>Clique sur "Insérer"</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu écris un texte sur les animaux. Tu insères une photo de chat pour illustrer ton texte.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Insère une image (n'importe laquelle) dans un document Word.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Où se trouve le bouton "Images" ? <strong>(Dans Insertion)</strong></li>
+                            <li>Peut-on insérer plusieurs images ? <strong>(Oui)</strong></li>
+                            <li>L'image reste-t-elle si on déplace le texte ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour insérer une image, je vais dans :</p>
+                            <div class="quiz-option">A) Accueil</div>
+                            <div class="quiz-option correct">B) Insertion ✅</div>
+                            <div class="quiz-option">C) Révision</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Une image dans un document sert à :</p>
+                            <div class="quiz-option correct">A) Illustrer le texte ✅</div>
+                            <div class="quiz-option">B) Écrire du texte</div>
+                            <div class="quiz-option">C) Créer un tableau</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On insère une image depuis le menu Insertion. Les images illustrent et rendent le document plus intéressant.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Insertion → Images</li>
+                            <li>Choisir une image sur l'ordinateur</li>
+                            <li>L'image illustre le texte</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 23 -->
+                <div class="chapitre-card" data-chapitre="23">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">23</span>
+                        <span class="chapitre-title">Redimensionner une image</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à redimensionner une image pour l'adapter à ton document.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Redimensionner une image, c'est comme l'agrandir ou la réduire pour qu'elle soit à la bonne taille.</p>
+                        <div class="exemple-box">
+                            <strong>Comment redimensionner :</strong>
+                            <ul>
+                                <li>Clique sur l'image pour la sélectionner</li>
+                                <li>Des petits carrés apparaissent sur les bords</li>
+                                <li>Attrape un carré avec la souris</li>
+                                <li>Tire pour agrandir ou réduire</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as une photo trop grande. Tu la réduis pour qu'elle rentre bien dans ta page.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Insère une image et redimensionne-la en la rendant plus petite.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Comment sélectionner une image ? <strong>(Cliquer dessus)</strong></li>
+                            <li>Que faut-il faire pour agrandir une image ? <strong>(Tirer un carré vers l'extérieur)</strong></li>
+                            <li>Peut-on garder les proportions ? <strong>(Oui, en tirant par les coins)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour redimensionner une image, je :</p>
+                            <div class="quiz-option">A) Clique droit</div>
+                            <div class="quiz-option correct">B) Tire sur les carrés aux bords ✅</div>
+                            <div class="quiz-option">C) Double-clique</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Redimensionner une image permet de :</p>
+                            <div class="quiz-option">A) Changer sa couleur</div>
+                            <div class="quiz-option correct">B) L'agrandir ou la réduire ✅</div>
+                            <div class="quiz-option">C) La supprimer</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On redimensionne une image en tirant sur les carrés autour d'elle. On peut l'agrandir ou la réduire.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Cliquer sur l'image pour la sélectionner</li>
+                            <li>Tirer sur les carrés pour changer la taille</li>
+                            <li>Les coins gardent les proportions</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 24 -->
+                <div class="chapitre-card" data-chapitre="24">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">24</span>
+                        <span class="chapitre-title">Ajouter des formes</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à ajouter des formes géométriques dans un document.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Les formes, ce sont des dessins comme des carrés, des cercles, des flèches ou des étoiles. On peut les utiliser pour décorer ou expliquer.</p>
+                        <div class="exemple-box">
+                            <strong>Comment ajouter une forme :</strong>
+                            <ul>
+                                <li>Va dans le menu "Insertion"</li>
+                                <li>Clique sur "Formes"</li>
+                                <li>Choisis une forme dans la liste</li>
+                                <li>Clique et fais glisser sur la page pour la dessiner</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu fais un schéma et tu mets une flèche pour montrer une direction.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ajoute un rectangle bleu et une flèche rouge dans un document.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Où se trouve le bouton "Formes" ? <strong>(Dans Insertion)</strong></li>
+                            <li>Peut-on changer la couleur d'une forme ? <strong>(Oui)</strong></li>
+                            <li>À quoi servent les formes ? <strong>(À illustrer et décorer)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour ajouter une forme, je vais dans :</p>
+                            <div class="quiz-option">A) Accueil</div>
+                            <div class="quiz-option correct">B) Insertion → Formes ✅</div>
+                            <div class="quiz-option">C) Révision</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Une flèche est une :</p>
+                            <div class="quiz-option">A) Image</div>
+                            <div class="quiz-option correct">B) Forme ✅</div>
+                            <div class="quiz-option">C) Police</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On ajoute des formes depuis Insertion → Formes. Les formes permettent d'illustrer et de décorer les documents.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Insertion → Formes</li>
+                            <li>Choisir une forme dans la liste</li>
+                            <li>Dessiner en cliquant et en faisant glisser</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 25 à 45 seront ajoutés de la même manière -->
+                <div style="text-align: center; padding: var(--spacing-8); margin-top: var(--spacing-6); background: var(--glass-bg); border-radius: var(--border-radius-xl);">
+                    <p style="font-size: var(--font-size-lg); margin-bottom: var(--spacing-4);">
+                        📚 <strong>45 chapitres</strong> pour maîtriser Word de A à Z.<br>
+                        Les chapitres 25 à 45 sont disponibles dans la version complète.
+                    </p>
+                    <a href="inscription.html" class="btn btn-primary btn-large">🚀 Commencer la formation complète</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script>
+        // Gestion de l'ouverture/fermeture des chapitres
+        function toggleChapitre(header) {
+            const card = header.closest('.chapitre-card');
+            if (!card) return;
+            const isOpen = card.classList.contains('open');
+            // Fermer tous les autres
+            document.querySelectorAll('.chapitre-card.open').forEach(c => c.classList.remove('open'));
+            if (!isOpen) {
+                card.classList.add('open');
+            }
+            updateProgression();
+        }
+
+        // Ouvrir tous les chapitres
+        function ouvrirTous() {
+            document.querySelectorAll('.chapitre-card').forEach(c => c.classList.add('open'));
+            updateProgression();
+        }
+
+        // Fermer tous les chapitres
+        function fermerTous() {
+            document.querySelectorAll('.chapitre-card').forEach(c => c.classList.remove('open'));
+            updateProgression();
+        }
+
+        // Marquer un chapitre comme terminé
+        function marquerTermine(btn) {
+            const card = btn.closest('.chapitre-card');
+            if (!card) return;
+            card.classList.add('termine');
+            btn.textContent = '✅ Terminé !';
+            btn.disabled = true;
+            btn.style.opacity = '0.6';
+            updateProgression();
+        }
+
+        // Mettre à jour la progression
+        function updateProgression() {
+            const total = document.querySelectorAll('.chapitre-card').length;
+            const termines = document.querySelectorAll('.chapitre-card.termine').length;
+            const pourcentage = Math.round((termines / total) * 100);
+            
+            const progressFill = document.getElementById('progressFill');
+            const chapitreCount = document.getElementById('chapitreCount');
+            
+            if (progressFill) {
+                progressFill.style.width = pourcentage + '%';
+            }
+            if (chapitreCount) {
+                chapitreCount.textContent = `${termines}/${total} chapitres`;
+            }
+        }
+
+        // Initialisation
+        document.addEventListener('DOMContentLoaded', function() {
+            updateProgression();
+        });
+    </script>
+</body>
+</html>

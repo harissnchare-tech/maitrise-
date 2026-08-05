@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription – HARISS Academy</title>
+    <link rel="canonical" href="https://hariss.fr/inscription.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .auth-container {
+            max-width: 440px;
+            margin: 0 auto;
+        }
+        .auth-container .form-group {
+            margin-bottom: var(--spacing-4);
+        }
+        .auth-container label {
+            display: block;
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--spacing-1);
+            color: var(--color-gray-700);
+        }
+        .auth-container input {
+            width: 100%;
+            padding: var(--spacing-3) var(--spacing-4);
+            border: 2px solid var(--color-gray-200);
+            border-radius: var(--border-radius-md);
+            font-size: var(--font-size-base);
+            transition: border-color var(--transition-base);
+        }
+        .auth-container input:focus {
+            outline: none;
+            border-color: var(--color-primary);
+        }
+        .auth-container .btn {
+            width: 100%;
+        }
+        .auth-container .checkbox-group {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-2);
+            font-size: var(--font-size-sm);
+        }
+        .auth-container .checkbox-group input[type="checkbox"] {
+            width: auto;
+            accent-color: var(--color-primary);
+        }
+    </style>
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo"><a href="index.html"><span class="logo-gradient">HARISS</span><span class="logo-subtitle">Academy</span></a></div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link">Formations</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary active">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section style="padding: calc(72px + var(--spacing-16)) 0 var(--spacing-16); background: var(--color-gray-50); min-height: 80vh; display: flex; align-items: center;">
+            <div class="container">
+                <div class="auth-container glass-card">
+                    <h2 style="text-align: center; margin-bottom: var(--spacing-2);">🚀 Créez votre compte</h2>
+                    <p style="text-align: center; color: var(--color-gray-500); margin-bottom: var(--spacing-6);">Gratuit et sans engagement.</p>
+                    <form onsubmit="window.location.href='tableau-de-bord.html'; return false;">
+                        <div class="form-group">
+                            <label for="prenom">Prénom</label>
+                            <input type="text" id="prenom" placeholder="Votre prénom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="nom">Nom</label>
+                            <input type="text" id="nom" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="exemple@hariss.fr" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="password">Mot de passe</label>
+                            <input type="password" id="password" placeholder="Au moins 8 caractères" required>
+                        </div>
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="conditions" required>
+                            <label for="conditions" style="font-weight: var(--font-weight-regular); font-size: var(--font-size-sm);">
+                                J'accepte les <a href="conditions-utilisation.html" style="color: var(--color-primary);">conditions d'utilisation</a>
+                            </label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">S'inscrire gratuitement</button>
+                    </form>
+                    <p style="text-align: center; margin-top: var(--spacing-4); font-size: var(--font-size-sm);">
+                        Déjà inscrit ? <a href="connexion.html" style="color: var(--color-primary); font-weight: var(--font-weight-semibold);">Connectez-vous</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo"><a href="index.html"><span class="logo-gradient">HARISS</span><span class="logo-subtitle">Academy</span></a></div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col"><h4>Formations</h4><ul><li><a href="formation-word.html">Microsoft Word</a></li><li><a href="formation-excel.html">Microsoft Excel</a></li><li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li></ul></div>
+                <div class="footer-col"><h4>Ressources</h4><ul><li><a href="exercices.html">Exercices</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+                <div class="footer-col"><h4>Légal</h4><ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="politique-confidentialite.html">Politique de confidentialité</a></li><li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 HARISS Academy. Tous droits réservés.</p><p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p></div>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

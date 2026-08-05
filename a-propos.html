@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>À propos – HARISS Academy</title>
+    <meta name="description" content="Découvrez HARISS, la plateforme d'apprentissage de Microsoft Office pour tous, dès 6 ans. Notre mission, notre équipe et nos valeurs.">
+    <link rel="canonical" href="https://hariss.fr/a-propos.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner" aria-label="En-tête du site">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="HARISS – Accueil">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link active" aria-current="page">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost" aria-label="Se connecter">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary" aria-label="S'inscrire gratuitement">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu mobile">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <!-- Hero section -->
+        <section class="hero-section" style="min-height: auto; padding: calc(72px + var(--spacing-12)) 0 var(--spacing-12);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">À propos</span>
+                    <h1 class="section-title">Notre <span class="highlight">mission</span></h1>
+                    <p class="section-description">Rendre l'informatique accessible à tous, sans exception.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notre histoire -->
+        <section style="padding: var(--spacing-12) 0; background: var(--color-white);">
+            <div class="container">
+                <div class="about-grid" style="grid-template-columns: 1fr 1fr; gap: var(--spacing-12); align-items: center;">
+                    <div>
+                        <h2>Notre histoire</h2>
+                        <p style="margin-bottom: var(--spacing-4); font-size: var(--font-size-lg);">
+                            HARISS est née d'une conviction profonde : <strong>l'informatique doit être à la portée de tous</strong>.
+                        </p>
+                        <p>
+                            En 2024, notre fondateur, passionné par l'éducation et les nouvelles technologies, 
+                            a constaté que des millions de personnes dans le monde n'avaient jamais eu l'opportunité 
+                            d'apprendre les bases de l'informatique. Les cours étaient trop chers, trop complexes 
+                            ou pas adaptés aux débutants.
+                        </p>
+                        <p style="margin-top: var(--spacing-4);">
+                            C'est ainsi qu'est née HARISS Academy : <strong>une plateforme gratuite, simple et efficace</strong> 
+                            pour apprendre Microsoft Office, accessible à tous, même aux enfants dès 6 ans.
+                        </p>
+                    </div>
+                    <div class="glass-card" style="text-align: center; padding: var(--spacing-10);">
+                        <span style="font-size: 80px; display: block; margin-bottom: var(--spacing-4);">🚀</span>
+                        <h3>Notre vision</h3>
+                        <p>Un monde où chaque personne, quel que soit son âge ou son origine, 
+                        maîtrise les outils numériques essentiels.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nos valeurs -->
+        <section style="padding: var(--spacing-12) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nos <span class="highlight">valeurs</span></h2>
+                </div>
+                <div class="about-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🎓</div>
+                        <h3>Éducation pour tous</h3>
+                        <p>L'apprentissage ne doit pas être un privilège. Nous rendons l'éducation accessible à tous, gratuitement.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">💡</div>
+                        <h3>Simplicité</h3>
+                        <p>Nous croyons que tout le monde peut apprendre. Nos cours utilisent un langage simple et des explications claires.</p>
+                    </div>
+                    <div class="about-card glass-card">
+                        <div class="about-icon">🌟</div>
+                        <h3>Excellence</h3>
+                        <p>Nous nous engageons à fournir un contenu de qualité, des exercices pertinents et un suivi personnalisé.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- L'équipe -->
+        <section style="padding: var(--spacing-12) 0; background: var(--color-white);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">L'équipe <span class="highlight">HARISS</span></h2>
+                    <p class="section-description">Des passionnés d'éducation et de technologie au service de votre apprentissage.</p>
+                </div>
+                <div class="temoignages-grid" style="grid-template-columns: repeat(3, 1fr);">
+                    <div class="temoignage-card glass-card" style="text-align: center;">
+                        <div style="font-size: 60px; margin-bottom: var(--spacing-3);">👨‍🏫</div>
+                        <h4>Jean Dupont</h4>
+                        <p style="color: var(--color-primary); font-weight: var(--font-weight-semibold);">Fondateur & CEO</p>
+                        <p style="font-size: var(--font-size-sm);">Ancien enseignant, passionné par la pédagogie et les nouvelles technologies.</p>
+                    </div>
+                    <div class="temoignage-card glass-card" style="text-align: center;">
+                        <div style="font-size: 60px; margin-bottom: var(--spacing-3);">👩‍💻</div>
+                        <h4>Marie Martin</h4>
+                        <p style="color: var(--color-primary); font-weight: var(--font-weight-semibold);">Directrice pédagogique</p>
+                        <p style="font-size: var(--font-size-sm);">Experte en formation pour enfants et adultes, spécialiste de l'accessibilité.</p>
+                    </div>
+                    <div class="temoignage-card glass-card" style="text-align: center;">
+                        <div style="font-size: 60px; margin-bottom: var(--spacing-3);">💻</div>
+                        <h4>Thomas Bernard</h4>
+                        <p style="color: var(--color-primary); font-weight: var(--font-weight-semibold);">Développeur Senior</p>
+                        <p style="font-size: var(--font-size-sm);">Architecte logiciel, passionné par la création d'expériences d'apprentissage innovantes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chiffres clés -->
+        <section style="padding: var(--spacing-12) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">HARISS en <span class="highlight">chiffres</span></h2>
+                </div>
+                <div class="hero-stats" style="max-width: 800px; margin: 0 auto; grid-template-columns: repeat(4, 1fr);">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15000">0</span>
+                        <span class="stat-label">Étudiants</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="120">0</span>
+                        <span class="stat-label">Cours</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="98" data-suffix="%">0%</span>
+                        <span class="stat-label">Satisfaction</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="4.8">0</span>
+                        <span class="stat-label">⭐ Note moyenne</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section" style="background: var(--color-white); padding: var(--spacing-12) 0;">
+            <div class="container">
+                <div class="cta-content glass-card">
+                    <h2 class="cta-title">Rejoignez <span class="highlight">l'aventure</span></h2>
+                    <p class="cta-description">Apprenez Word, Excel et PowerPoint gratuitement, à votre rythme.</p>
+                    <a href="inscription.html" class="btn btn-primary btn-large">🚀 Commencer gratuitement</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

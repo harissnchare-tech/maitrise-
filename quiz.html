@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz – HARISS Academy</title>
+    <meta name="description" content="Testez vos connaissances avec des quiz interactifs sur Word, Excel et PowerPoint.">
+    <link rel="canonical" href="https://hariss.fr/quiz.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .quiz-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .progress-container {
+            width: 100%;
+            height: 10px;
+            background: var(--color-gray-200);
+            border-radius: var(--border-radius-full);
+            overflow: hidden;
+            margin-bottom: var(--spacing-6);
+        }
+        .progress-container .progress-fill {
+            height: 100%;
+            background: var(--color-primary-gradient);
+            border-radius: var(--border-radius-full);
+            transition: width 0.5s ease;
+        }
+        .quiz-question {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-xl);
+            padding: var(--spacing-8);
+            margin-bottom: var(--spacing-6);
+        }
+        .quiz-question .question-number {
+            font-size: var(--font-size-sm);
+            color: var(--color-primary);
+            font-weight: var(--font-weight-semibold);
+        }
+        .quiz-question .question-text {
+            font-size: var(--font-size-xl);
+            font-weight: var(--font-weight-semibold);
+            margin: var(--spacing-3) 0;
+        }
+        .quiz-options {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-3);
+        }
+        .quiz-options label {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-3);
+            padding: var(--spacing-3) var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            border: 2px solid var(--color-gray-200);
+            cursor: pointer;
+            transition: all var(--transition-base);
+        }
+        .quiz-options label:hover {
+            border-color: var(--color-primary-light);
+            background: var(--color-gray-50);
+        }
+        .quiz-options label.correct {
+            border-color: #22c55e;
+            background: #dcfce7;
+        }
+        .quiz-options label.incorrect {
+            border-color: #ef4444;
+            background: #fee2e2;
+        }
+        .quiz-result {
+            text-align: center;
+            padding: var(--spacing-8);
+        }
+        .quiz-result .score-display {
+            font-size: var(--font-size-5xl);
+            font-weight: var(--font-weight-extrabold);
+            color: var(--color-primary);
+        }
+        .certificate-badge {
+            font-size: 80px;
+            margin: var(--spacing-4) 0;
+        }
+    </style>
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="quiz.html" class="nav-link active" aria-current="page">Quiz</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="quiz.html" class="mobile-nav-link">Quiz</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section style="padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Quiz</span>
+                    <h1 class="section-title">Testez vos <span class="highlight">connaissances</span></h1>
+                    <p class="section-description">Répondez aux questions et obtenez un certificat à la fin.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: var(--spacing-8) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <div class="quiz-container" id="quizContainer">
+                    <div class="progress-container">
+                        <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+                    </div>
+
+                    <div id="questionContainer">
+                        <!-- Les questions seront générées par JavaScript -->
+                    </div>
+
+                    <div id="resultContainer" style="display: none;">
+                        <div class="quiz-result glass-card">
+                            <div class="certificate-badge">🏆</div>
+                            <h2>Félicitations !</h2>
+                            <div class="score-display" id="finalScore">0/10</div>
+                            <p style="font-size: var(--font-size-lg); margin: var(--spacing-4) 0;">
+                                <span id="resultMessage">Vous avez réussi le quiz !</span>
+                            </p>
+                            <div id="certificateContainer" style="display: none;">
+                                <div style="background: var(--color-gray-50); border: 3px solid var(--color-primary); border-radius: var(--border-radius-xl); padding: var(--spacing-8); margin: var(--spacing-6) 0;">
+                                    <h3 style="color: var(--color-primary);">📜 CERTIFICAT DE RÉUSSITE</h3>
+                                    <p>Ce certificat atteste que vous avez réussi le quiz avec succès.</p>
+                                    <p style="font-size: var(--font-size-sm); color: var(--color-gray-500);">Félicitations pour votre apprentissage !</p>
+                                </div>
+                            </div>
+                            <div style="display: flex; gap: var(--spacing-4); justify-content: center; flex-wrap: wrap;">
+                                <button class="btn btn-primary" onclick="resetQuiz()">🔄 Recommencer</button>
+                                <button class="btn btn-secondary" onclick="window.print()">🖨️ Imprimer le certificat</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Données des questions
+        const quizData = [
+            {
+                question: "Quel raccourci permet de mettre un texte en gras dans Word ?",
+                options: ["Ctrl + G", "Ctrl + B", "Ctrl + I", "Ctrl + U"],
+                correct: 1
+            },
+            {
+                question: "Quelle formule Excel permet de faire la somme de cellules ?",
+                options: ["=MOYENNE()", "=SOMME()", "=MAX()", "=NB()"],
+                correct: 1
+            },
+            {
+                question: "Comment ajoute-t-on une nouvelle diapositive dans PowerPoint ?",
+                options: ["Ctrl + N", "Ctrl + M", "Ctrl + D", "Ctrl + S"],
+                correct: 1
+            },
+            {
+                question: "Où se trouve le bouton 'Enregistrer' dans Word ?",
+                options: ["Menu Accueil", "Menu Fichier", "Menu Affichage", "Menu Révision"],
+                correct: 1
+            },
+            {
+                question: "Quelle fonction permet de calculer la moyenne dans Excel ?",
+                options: ["=SOMME()", "=MOYENNE()", "=MIN()", "=MAX()"],
+                correct: 1
+            },
+            {
+                question: "Quel est le format de fichier natif de PowerPoint ?",
+                options: [".docx", ".xlsx", ".pptx", ".pdf"],
+                correct: 2
+            },
+            {
+                question: "Que permet de faire Ctrl + Z dans Word ?",
+                options: ["Annuler", "Rétablir", "Copier", "Coller"],
+                correct: 0
+            },
+            {
+                question: "Quelle touche permet d'aller à la ligne dans un document ?",
+                options: ["Espace", "Entrée", "Tabulation", "Effacer"],
+                correct: 1
+            },
+            {
+                question: "Quel est l'icône de Microsoft Excel ?",
+                options: ["Une feuille verte", "Un classeur vert", "Un tableau vert", "Un graphique"],
+                correct: 1
+            },
+            {
+                question: "Que signifie PDF ?",
+                options: ["Portable Document Format", "Program Document File", "Personal Data Format", "Public Document Folder"],
+                correct: 0
+            }
+        ];
+
+        let currentQuestion = 0;
+        let score = 0;
+        let answered = false;
+
+        function loadQuestion(index) {
+            const container = document.getElementById('questionContainer');
+            const data = quizData[index];
+            
+            if (!data) {
+                showResult();
+                return;
+            }
+
+            const progress = ((index) / quizData.length) * 100;
+            document.getElementById('progressFill').style.width = progress + '%';
+
+            let html = `
+                <div class="quiz-question">
+                    <div class="question-number">Question ${index + 1} / ${quizData.length}</div>
+                    <div class="question-text">${data.question}</div>
+                    <div class="quiz-options">
+            `;
+
+            data.options.forEach((option, optIndex) => {
+                html += `
+                    <label data-optindex="${optIndex}">
+                        <input type="radio" name="quiz" value="${optIndex}">
+                        ${option}
+                    </label>
+                `;
+            });
+
+            html += `
+                    </div>
+                    <button class="btn btn-primary" onclick="submitAnswer()" style="margin-top: var(--spacing-4);">
+                        Valider la réponse →
+                    </button>
+                </div>
+            `;
+
+            container.innerHTML = html;
+            answered = false;
+        }
+
+        function submitAnswer() {
+            if (answered) return;
+
+            const selected = document.querySelector('input[name="quiz"]:checked');
+            if (!selected) {
+                alert('Veuillez sélectionner une réponse.');
+                return;
+            }
+
+            answered = true;
+            const selectedValue = parseInt(selected.value);
+            const data = quizData[currentQuestion];
+            const isCorrect = selectedValue === data.correct;
+
+            if (isCorrect) {
+                score++;
+            }
+
+            // Afficher les bonnes/mauvaises réponses
+            const labels = document.querySelectorAll('.quiz-options label');
+            labels.forEach((label, index) => {
+                const input = label.querySelector('input');
+                input.disabled = true;
+                if (index === data.correct) {
+                    label.classList.add('correct');
+                } else if (index === selectedValue && !isCorrect) {
+                    label.classList.add('incorrect');
+                }
+            });
+
+            // Désactiver le bouton
+            const btn = document.querySelector('.quiz-question .btn');
+            btn.disabled = true;
+
+            // Passer à la question suivante après un délai
+            setTimeout(() => {
+                currentQuestion++;
+                if (currentQuestion < quizData.length) {
+                    loadQuestion(currentQuestion);
+                } else {
+                    showResult();
+                }
+            }, 1500);
+        }
+
+        function showResult() {
+            document.getElementById('questionContainer').style.display = 'none';
+            document.getElementById('resultContainer').style.display = 'block';
+            document.getElementById('progressFill').style.width = '100%';
+
+            const finalScore = document.getElementById('finalScore');
+            finalScore.textContent = `${score}/${quizData.length}`;
+
+            const message = document.getElementById('resultMessage');
+            const certificate = document.getElementById('certificateContainer');
+
+            const percentage = (score / quizData.length) * 100;
+
+            if (percentage >= 80) {
+                message.textContent = '🎉 Excellent ! Vous êtes un expert !';
+                certificate.style.display = 'block';
+            } else if (percentage >= 50) {
+                message.textContent = '👏 Bon travail ! Continuez à vous entraîner.';
+                certificate.style.display = 'none';
+            } else {
+                message.textContent = '💪 N\'abandonnez pas ! Revoir les cours et réessayez.';
+                certificate.style.display = 'none';
+            }
+        }
+
+        function resetQuiz() {
+            currentQuestion = 0;
+            score = 0;
+            document.getElementById('resultContainer').style.display = 'none';
+            document.getElementById('questionContainer').style.display = 'block';
+            loadQuestion(0);
+        }
+
+        // Charger la première question
+        loadQuestion(0);
+    </script>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

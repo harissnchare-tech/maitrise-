@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercices – HARISS Academy</title>
+    <meta name="description" content="Entraînez-vous avec des exercices interactifs sur Word, Excel et PowerPoint. Correction immédiate et progression.">
+    <link rel="canonical" href="https://hariss.fr/exercices.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .exercice-interactif {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-xl);
+            padding: var(--spacing-8);
+            margin-bottom: var(--spacing-8);
+        }
+        .exercice-interactif .question {
+            font-size: var(--font-size-lg);
+            font-weight: var(--font-weight-semibold);
+            margin-bottom: var(--spacing-4);
+        }
+        .exercice-interactif .options {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-2);
+            margin-bottom: var(--spacing-4);
+        }
+        .exercice-interactif .options label {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-2);
+            padding: var(--spacing-2) var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            border: 2px solid var(--color-gray-200);
+            cursor: pointer;
+            transition: all var(--transition-base);
+        }
+        .exercice-interactif .options label:hover {
+            background: var(--color-gray-50);
+            border-color: var(--color-primary-light);
+        }
+        .exercice-interactif .options input[type="radio"] {
+            accent-color: var(--color-primary);
+            width: 18px;
+            height: 18px;
+        }
+        .exercice-interactif .btn-check {
+            margin-top: var(--spacing-4);
+        }
+        .exercice-interactif .reponse {
+            margin-top: var(--spacing-4);
+            padding: var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            display: none;
+        }
+        .exercice-interactif .reponse.correct {
+            display: block;
+            background: #dcfce7;
+            color: #166534;
+            border: 1px solid #86efac;
+        }
+        .exercice-interactif .reponse.incorrect {
+            display: block;
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fca5a5;
+        }
+        .exercice-interactif .reponse .explanation {
+            margin-top: var(--spacing-2);
+            font-size: var(--font-size-sm);
+        }
+        .score-display {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-extrabold);
+            color: var(--color-primary);
+            text-align: center;
+        }
+    </style>
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link active" aria-current="page">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section style="padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Exercices</span>
+                    <h1 class="section-title">Entraînez-vous <span class="highlight">au quotidien</span></h1>
+                    <p class="section-description">Des exercices interactifs avec correction immédiate pour progresser à votre rythme.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: var(--spacing-8) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <h2 style="margin-bottom: var(--spacing-6);">📝 Word – Mise en forme de texte</h2>
+                
+                <div class="exercice-interactif" id="exercice1">
+                    <div class="question">Question 1 : Comment met-on un texte en gras dans Word ?</div>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q1" value="A">
+                            A. Ctrl + G
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="B">
+                            B. Ctrl + B
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="C">
+                            C. Ctrl + I
+                        </label>
+                        <label>
+                            <input type="radio" name="q1" value="D">
+                            D. Ctrl + U
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-check" onclick="checkAnswer('q1', 'B', 'reponse1')">Vérifier</button>
+                    <div id="reponse1" class="reponse">
+                        <strong>Bonne réponse : B. Ctrl + B</strong>
+                        <div class="explanation">💡 Ctrl + B est le raccourci pour mettre le texte en gras. Ctrl + I pour l'italique, Ctrl + U pour le souligné.</div>
+                    </div>
+                </div>
+
+                <div class="exercice-interactif" id="exercice2">
+                    <div class="question">Question 2 : Où se trouve le bouton pour enregistrer un document ?</div>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q2" value="A">
+                            A. Dans le menu "Fichier"
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="B">
+                            B. Dans le menu "Affichage"
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="C">
+                            C. Dans le menu "Révision"
+                        </label>
+                        <label>
+                            <input type="radio" name="q2" value="D">
+                            D. Dans le menu "Accueil"
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-check" onclick="checkAnswer('q2', 'A', 'reponse2')">Vérifier</button>
+                    <div id="reponse2" class="reponse">
+                        <strong>Bonne réponse : A. Dans le menu "Fichier"</strong>
+                        <div class="explanation">💡 Le menu "Fichier" contient toutes les actions importantes : Enregistrer, Enregistrer sous, Ouvrir, etc.</div>
+                    </div>
+                </div>
+
+                <h2 style="margin: var(--spacing-8) 0 var(--spacing-6);">📊 Excel – Formules de base</h2>
+
+                <div class="exercice-interactif" id="exercice3">
+                    <div class="question">Question 1 : Quelle formule permet de faire la somme de cellules dans Excel ?</div>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q3" value="A">
+                            A. =MOYENNE()
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="B">
+                            B. =SOMME()
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="C">
+                            C. =MAX()
+                        </label>
+                        <label>
+                            <input type="radio" name="q3" value="D">
+                            D. =NB()
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-check" onclick="checkAnswer('q3', 'B', 'reponse3')">Vérifier</button>
+                    <div id="reponse3" class="reponse">
+                        <strong>Bonne réponse : B. =SOMME()</strong>
+                        <div class="explanation">💡 =SOMME() est la formule pour additionner des valeurs. Exemple : =SOMME(A1:A10) additionne les cellules A1 à A10.</div>
+                    </div>
+                </div>
+
+                <h2 style="margin: var(--spacing-8) 0 var(--spacing-6);">🎤 PowerPoint – Créer une présentation</h2>
+
+                <div class="exercice-interactif" id="exercice4">
+                    <div class="question">Question 1 : Comment ajoute-t-on une nouvelle diapositive dans PowerPoint ?</div>
+                    <div class="options">
+                        <label>
+                            <input type="radio" name="q4" value="A">
+                            A. Ctrl + N
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="B">
+                            B. Ctrl + M
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="C">
+                            C. Ctrl + D
+                        </label>
+                        <label>
+                            <input type="radio" name="q4" value="D">
+                            D. Ctrl + S
+                        </label>
+                    </div>
+                    <button class="btn btn-primary btn-check" onclick="checkAnswer('q4', 'B', 'reponse4')">Vérifier</button>
+                    <div id="reponse4" class="reponse">
+                        <strong>Bonne réponse : B. Ctrl + M</strong>
+                        <div class="explanation">💡 Ctrl + M est le raccourci pour ajouter une nouvelle diapositive dans PowerPoint.</div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; padding: var(--spacing-8);">
+                    <div class="score-display">
+                        Score : <span id="score">0</span>/4
+                    </div>
+                    <button class="btn btn-secondary" onclick="resetExercices()" style="margin-top: var(--spacing-4);">
+                        🔄 Recommencer tous les exercices
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        let score = 0;
+        const totalQuestions = 4;
+
+        function checkAnswer(questionName, correctAnswer, reponseId) {
+            const selected = document.querySelector(`input[name="${questionName}"]:checked`);
+            const reponseDiv = document.getElementById(reponseId);
+            
+            if (!selected) {
+                alert('Veuillez sélectionner une réponse.');
+                return;
+            }
+
+            if (selected.value === correctAnswer) {
+                reponseDiv.className = 'reponse correct';
+                score++;
+            } else {
+                reponseDiv.className = 'reponse incorrect';
+            }
+
+            // Désactiver les boutons radio
+            document.querySelectorAll(`input[name="${questionName}"]`).forEach(input => {
+                input.disabled = true;
+            });
+
+            // Désactiver le bouton
+            const btn = reponseDiv.parentElement.querySelector('.btn-check');
+            btn.disabled = true;
+
+            // Mettre à jour le score
+            document.getElementById('score').textContent = score;
+
+            // Afficher la réponse
+            reponseDiv.style.display = 'block';
+        }
+
+        function resetExercices() {
+            // Réinitialiser le score
+            score = 0;
+            document.getElementById('score').textContent = '0';
+
+            // Réinitialiser tous les exercices
+            document.querySelectorAll('.exercice-interactif').forEach(exercice => {
+                // Réactiver les boutons radio
+                exercice.querySelectorAll('input[type="radio"]').forEach(input => {
+                    input.disabled = false;
+                    input.checked = false;
+                });
+
+                // Réactiver les boutons
+                const btn = exercice.querySelector('.btn-check');
+                if (btn) btn.disabled = false;
+
+                // Cacher les réponses
+                const reponse = exercice.querySelector('.reponse');
+                if (reponse) {
+                    reponse.className = 'reponse';
+                    reponse.style.display = 'none';
+                }
+            });
+        }
+    </script>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

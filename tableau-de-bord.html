@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord – HARISS Academy</title>
+    <meta name="description" content="Suivez votre progression, vos statistiques et vos badges sur HARISS.">
+    <link rel="canonical" href="https://hariss.fr/tableau-de-bord.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-4);
+            margin-bottom: var(--spacing-8);
+        }
+        .dashboard-card {
+            text-align: center;
+            padding: var(--spacing-6);
+        }
+        .dashboard-card .stat-number {
+            font-size: var(--font-size-4xl);
+        }
+        .badge-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: var(--spacing-4);
+        }
+        .badge-item {
+            text-align: center;
+            padding: var(--spacing-4);
+            background: var(--color-gray-50);
+            border-radius: var(--border-radius-lg);
+            transition: all var(--transition-base);
+        }
+        .badge-item .badge-icon {
+            font-size: var(--font-size-4xl);
+        }
+        .badge-item.locked {
+            opacity: 0.4;
+            filter: grayscale(1);
+        }
+        @media (max-width: 768px) {
+            .dashboard-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .badge-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="profil.html" class="btn btn-ghost">👤 Mon profil</a>
+                <a href="index.html" class="btn btn-primary">Déconnexion</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="profil.html" class="mobile-nav-link">Mon profil</a></li>
+                <li><a href="index.html" class="mobile-nav-link">Déconnexion</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section style="padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <h1>👋 Bienvenue, <span class="highlight">Utilisateur</span></h1>
+                <p style="color: var(--color-gray-500);">Voici votre tableau de bord personnel.</p>
+            </div>
+        </section>
+
+        <section style="padding: 0 0 var(--spacing-12); background: var(--color-gray-50);">
+            <div class="container">
+                <!-- Statistiques -->
+                <div class="dashboard-grid">
+                    <div class="dashboard-card glass-card">
+                        <div class="stat-number" style="color: var(--color-primary);">68%</div>
+                        <div>Progression globale</div>
+                    </div>
+                    <div class="dashboard-card glass-card">
+                        <div class="stat-number" style="color: var(--color-primary);">12</div>
+                        <div>Modules terminés</div>
+                    </div>
+                    <div class="dashboard-card glass-card">
+                        <div class="stat-number" style="color: var(--color-primary);">8</div>
+                        <div>Badges gagnés</div>
+                    </div>
+                    <div class="dashboard-card glass-card">
+                        <div class="stat-number" style="color: var(--color-primary);">15h</div>
+                        <div>Temps passé</div>
+                    </div>
+                </div>
+
+                <!-- Badges -->
+                <h2 style="margin: var(--spacing-8) 0 var(--spacing-4);">🏅 Mes badges</h2>
+                <div class="badge-grid">
+                    <div class="badge-item"><div class="badge-icon">🌟</div><div>Débutant</div></div>
+                    <div class="badge-item"><div class="badge-icon">📝</div><div>Écrivain</div></div>
+                    <div class="badge-item"><div class="badge-icon">📊</div><div>Analyste</div></div>
+                    <div class="badge-item locked"><div class="badge-icon">🔒</div><div>Expert (à débloquer)</div></div>
+                </div>
+
+                <!-- Derniers cours -->
+                <h2 style="margin: var(--spacing-8) 0 var(--spacing-4);">📚 Derniers cours suivis</h2>
+                <div class="formations-grid" style="grid-template-columns: 1fr 1fr 1fr;">
+                    <div class="formation-card glass-card">
+                        <h3>Word – Mise en forme</h3>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                        <p style="font-size: var(--font-size-sm);">80% terminé</p>
+                        <a href="formation-word.html" class="btn btn-small">Continuer →</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <h3>Excel – Formules</h3>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 45%;"></div></div>
+                        <p style="font-size: var(--font-size-sm);">45% terminé</p>
+                        <a href="formation-excel.html" class="btn btn-small">Continuer →</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <h3>PowerPoint – Présentations</h3>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 20%;"></div></div>
+                        <p style="font-size: var(--font-size-sm);">20% terminé</p>
+                        <a href="formation-powerpoint.html" class="btn btn-small">Continuer →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo"><a href="index.html"><span class="logo-gradient">HARISS</span><span class="logo-subtitle">Academy</span></a></div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col"><h4>Formations</h4><ul><li><a href="formation-word.html">Microsoft Word</a></li><li><a href="formation-excel.html">Microsoft Excel</a></li><li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li></ul></div>
+                <div class="footer-col"><h4>Ressources</h4><ul><li><a href="exercices.html">Exercices</a></li><li><a href="quiz.html">Quiz</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+                <div class="footer-col"><h4>Légal</h4><ul><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="politique-confidentialite.html">Politique de confidentialité</a></li><li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2026 HARISS Academy. Tous droits réservés.</p><p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p></div>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

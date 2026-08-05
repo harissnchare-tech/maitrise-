@@ -1,0 +1,1551 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formation Microsoft Excel – HARISS Academy</title>
+    <meta name="description" content="Formation complète Microsoft Excel : de débutant à expert. Cours, exercices et quiz pour maîtriser Excel.">
+    <link rel="canonical" href="https://hariss.fr/formation-excel.html">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <!-- ============================================================
+FAVICON ET ICÔNES PWA
+============================================================ -->
+
+<!-- Favicon standard -->
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48x48.png">
+
+<!-- Apple Touch Icon (iOS) -->
+<link rel="apple-touch-icon" sizes="57x57" href="/assets/icons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/icons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/icons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/icons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/icons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/icons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/icons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/icons/apple-touch-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="/assets/icons/apple-touch-icon-167x167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+
+<!-- Manifest PWA -->
+<link rel="manifest" href="/manifest.json">
+
+<!-- Thème couleur pour la barre d'adresse -->
+<meta name="theme-color" content="#2563EB">
+<meta name="msapplication-TileColor" content="#2563EB">
+<meta name="msapplication-TileImage" content="/assets/icons/ms-icon-144x144.png">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+</script>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link active" aria-current="page">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <section class="hero-section" style="min-height: auto; padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Formation</span>
+                    <h1 class="section-title">Microsoft <span class="highlight">Excel</span></h1>
+                    <p class="section-description">Maîtrisez les tableurs, les formules et les graphiques pour devenir un expert en données.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: var(--spacing-8) 0; background: var(--color-gray-50);">
+            <div class="container">
+                <div class="formations-grid" style="grid-template-columns: 1fr 1fr;">
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Partie 1</span>
+                        <h3>Les bases d'Excel</h3>
+                        <ul class="formation-features">
+                            <li>Les cellules, lignes et colonnes</li>
+                            <li>Les feuilles et classeurs</li>
+                            <li>Saisir et modifier des données</li>
+                            <li>Mise en forme de base</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer →</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Partie 2</span>
+                        <h3>Les formules</h3>
+                        <ul class="formation-features">
+                            <li>SOMME, MOYENNE, MIN, MAX</li>
+                            <li>NB, NBVAL</li>
+                            <li>SI, ET, OU</li>
+                            <li>RECHERCHEV / RECHERCHEX</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer →</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Partie 3</span>
+                        <h3>Analyse de données</h3>
+                        <ul class="formation-features">
+                            <li>Filtres et tris</li>
+                            <li>Tableaux et graphiques</li>
+                            <li>Mise en forme conditionnelle</li>
+                            <li>Impression et PDF</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer →</a>
+                    </div>
+                    <div class="formation-card glass-card">
+                        <span class="formation-badge">Partie 4</span>
+                        <h3>Astuces professionnelles</h3>
+                        <ul class="formation-features">
+                            <li>Raccourcis clavier</li>
+                            <li>Astuces de productivité</li>
+                            <li>Erreurs fréquentes</li>
+                            <li>Bonnes pratiques</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-small">Commencer →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Formation Microsoft Excel – HARISS Academy</title>
+    <meta name="description" content="Formation complète Microsoft Excel de A à Z. Cours pour enfants et adultes avec exercices et quiz interactifs.">
+    <meta name="keywords" content="Microsoft Excel, formation Excel, apprendre Excel, cours Excel, tableur, formules Excel">
+    <link rel="canonical" href="https://hariss.fr/formation-excel.html">
+    
+    <!-- FAVICON -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/icons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180x180.png">
+    <link rel="manifest" href="/manifest.json">
+    <meta name="theme-color" content="#2563EB">
+    
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles identiques à la formation Word */
+        .chapitre-card {
+            background: var(--glass-bg);
+            backdrop-filter: var(--glass-blur);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--border-radius-xl);
+            padding: var(--spacing-6);
+            margin-bottom: var(--spacing-4);
+            transition: all var(--transition-base);
+            cursor: pointer;
+        }
+        .chapitre-card:hover {
+            transform: translateX(8px);
+            box-shadow: var(--shadow-lg);
+        }
+        .chapitre-card.open {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow-glow);
+        }
+        .chapitre-header {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-4);
+            flex-wrap: wrap;
+        }
+        .chapitre-number {
+            font-size: var(--font-size-2xl);
+            font-weight: var(--font-weight-extrabold);
+            color: var(--color-primary);
+            min-width: 50px;
+        }
+        .chapitre-title {
+            flex: 1;
+            font-weight: var(--font-weight-semibold);
+            font-size: var(--font-size-lg);
+        }
+        .chapitre-badge {
+            font-size: var(--font-size-xs);
+            padding: var(--spacing-1) var(--spacing-3);
+            border-radius: var(--border-radius-full);
+            background: var(--color-primary-lighter);
+            color: var(--color-primary);
+            font-weight: var(--font-weight-semibold);
+        }
+        .chapitre-toggle {
+            font-size: var(--font-size-sm);
+            color: var(--color-gray-400);
+            transition: transform var(--transition-base);
+        }
+        .chapitre-card.open .chapitre-toggle {
+            transform: rotate(180deg);
+        }
+        .chapitre-content {
+            display: none;
+            margin-top: var(--spacing-4);
+            padding-top: var(--spacing-4);
+            border-top: 1px solid var(--color-gray-200);
+        }
+        .chapitre-card.open .chapitre-content {
+            display: block;
+            animation: fadeInUp 0.4s ease;
+        }
+        .chapitre-content h4 {
+            color: var(--color-primary);
+            margin: var(--spacing-4) 0 var(--spacing-2);
+            font-size: var(--font-size-base);
+        }
+        .chapitre-content h4:first-of-type {
+            margin-top: 0;
+        }
+        .chapitre-content ul {
+            list-style: disc;
+            padding-left: var(--spacing-6);
+            color: var(--color-gray-600);
+        }
+        .chapitre-content ul li {
+            margin-bottom: var(--spacing-1);
+        }
+        .chapitre-content .btn {
+            margin-top: var(--spacing-4);
+        }
+        .chapitre-content .exemple-box {
+            background: var(--color-gray-50);
+            padding: var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            border-left: 4px solid var(--color-primary);
+            margin: var(--spacing-3) 0;
+        }
+        .chapitre-content .quiz-option {
+            display: block;
+            padding: var(--spacing-2) var(--spacing-4);
+            margin: var(--spacing-1) 0;
+            border-radius: var(--border-radius-md);
+            border: 2px solid var(--color-gray-200);
+            transition: all var(--transition-base);
+        }
+        .chapitre-content .quiz-option.correct {
+            border-color: #22c55e;
+            background: #dcfce7;
+        }
+        .chapitre-content .quiz-option.incorrect {
+            border-color: #ef4444;
+            background: #fee2e2;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 8px;
+            background: var(--color-gray-200);
+            border-radius: var(--border-radius-full);
+            overflow: hidden;
+            margin: var(--spacing-4) 0;
+        }
+        .progress-bar .progress-fill {
+            height: 100%;
+            background: var(--color-primary-gradient);
+            border-radius: var(--border-radius-full);
+            transition: width 0.5s ease;
+            width: 0%;
+        }
+        .partie-title {
+            color: var(--color-primary);
+            font-size: var(--font-size-2xl);
+            margin: var(--spacing-8) 0 var(--spacing-4);
+            padding-bottom: var(--spacing-2);
+            border-bottom: 3px solid var(--color-primary-lighter);
+        }
+        .chapitre-content .objectif-icon {
+            font-size: var(--font-size-xl);
+            margin-right: var(--spacing-2);
+        }
+        .formule-box {
+            background: var(--color-gray-100);
+            padding: var(--spacing-3) var(--spacing-4);
+            border-radius: var(--border-radius-md);
+            font-family: 'Courier New', monospace;
+            font-size: var(--font-size-lg);
+            color: var(--color-primary);
+            margin: var(--spacing-2) 0;
+            border: 1px dashed var(--color-primary-light);
+        }
+        @media (max-width: 768px) {
+            .chapitre-header {
+                flex-wrap: wrap;
+            }
+            .chapitre-number {
+                min-width: 35px;
+                font-size: var(--font-size-xl);
+            }
+            .chapitre-title {
+                font-size: var(--font-size-base);
+            }
+            .chapitre-badge {
+                font-size: var(--font-size-xs);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header" role="banner">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html" aria-label="HARISS – Accueil">
+                    <span class="logo-gradient">HARISS</span>
+                    <span class="logo-subtitle">Academy</span>
+                </a>
+            </div>
+            <nav class="main-nav" role="navigation" aria-label="Navigation principale">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+                    <li><a href="index.html#formations" class="nav-link active" aria-current="page">Formations</a></li>
+                    <li><a href="exercices.html" class="nav-link">Exercices</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="connexion.html" class="btn btn-ghost" aria-label="Se connecter">Se connecter</a>
+                <a href="inscription.html" class="btn btn-primary" aria-label="S'inscrire gratuitement">S'inscrire</a>
+            </div>
+            <button class="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+        <div id="mobile-menu" class="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu mobile">
+            <ul class="mobile-nav-list">
+                <li><a href="index.html" class="mobile-nav-link">Accueil</a></li>
+                <li><a href="a-propos.html" class="mobile-nav-link">À propos</a></li>
+                <li><a href="index.html#formations" class="mobile-nav-link">Formations</a></li>
+                <li><a href="exercices.html" class="mobile-nav-link">Exercices</a></li>
+                <li><a href="faq.html" class="mobile-nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+                <li><a href="connexion.html" class="mobile-nav-link">Se connecter</a></li>
+                <li><a href="inscription.html" class="mobile-nav-link btn btn-primary">S'inscrire</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main role="main">
+        <!-- Hero -->
+        <section class="hero-section" style="min-height: auto; padding: calc(72px + var(--spacing-12)) 0 var(--spacing-8);">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Formation complète</span>
+                    <h1 class="section-title">Microsoft <span class="highlight">Excel</span></h1>
+                    <p class="section-description">De débutant à expert, maîtrisez le tableur le plus puissant du monde. Apprenez les formules, les graphiques et l'analyse de données.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progression -->
+        <section style="padding: 0 0 var(--spacing-8); background: var(--color-gray-50);">
+            <div class="container">
+                <div class="glass-card">
+                    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-4);">
+                        <div>
+                            <h3 style="margin-bottom: var(--spacing-1);">📊 Votre progression</h3>
+                            <p style="font-size: var(--font-size-sm); color: var(--color-gray-500);">0% terminé</p>
+                        </div>
+                        <div style="flex: 1; max-width: 400px;">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%;" id="progressFill"></div>
+                            </div>
+                        </div>
+                        <span style="font-weight: var(--font-weight-semibold); color: var(--color-primary);" id="chapitreCount">0/50 chapitres</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Liste des chapitres -->
+        <section style="padding: var(--spacing-8) 0 var(--spacing-12); background: var(--color-gray-50);">
+            <div class="container">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--spacing-4); margin-bottom: var(--spacing-6);">
+                    <h2>📚 Tous les chapitres</h2>
+                    <div style="display: flex; gap: var(--spacing-2);">
+                        <button class="btn btn-small btn-primary" onclick="ouvrirTous()">Ouvrir tout</button>
+                        <button class="btn btn-small btn-secondary" onclick="fermerTous()">Fermer tout</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 1 : Les bases d'Excel -->
+                <h3 class="partie-title">Partie 1 : Les bases d'Excel</h3>
+
+                <!-- Chapitre 1 -->
+                <div class="chapitre-card" data-chapitre="1">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">01</span>
+                        <span class="chapitre-title">Qu'est-ce qu'Excel ?</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Comprendre ce qu'est Excel et à quoi il sert.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Excel, c'est un programme qui permet de faire des tableaux avec des chiffres. C'est comme une grande feuille de calcul magique !</p>
+                        <div class="exemple-box">
+                            <strong>À quoi sert Excel ?</strong>
+                            <ul>
+                                <li>📊 Faire des calculs (addition, moyenne, etc.)</li>
+                                <li>📋 Organiser des données (listes, tableaux)</li>
+                                <li>📈 Créer des graphiques</li>
+                                <li>📝 Faire des budgets et des comptes</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu veux savoir combien d'argent de poche tu as économisé. Tu mets chaque semaine dans une case et Excel calcule le total tout seul !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ouvre Excel. Que vois-tu ? Une grande grille avec des cases. Ces cases s'appellent des "cellules".</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi sert Excel ? <strong>(À faire des tableaux et des calculs)</strong></li>
+                            <li>Comment s'appellent les cases dans Excel ? <strong>(Des cellules)</strong></li>
+                            <li>Excel peut-il faire des graphiques ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Excel est un programme pour :</p>
+                            <div class="quiz-option correct">A) Faire des tableaux et des calculs ✅</div>
+                            <div class="quiz-option">B) Écrire des lettres</div>
+                            <div class="quiz-option">C) Faire des présentations</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Les cases dans Excel s'appellent :</p>
+                            <div class="quiz-option">A) Des boîtes</div>
+                            <div class="quiz-option correct">B) Des cellules ✅</div>
+                            <div class="quiz-option">C) Des carrés</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Excel est un tableur qui permet de faire des calculs, des tableaux et des graphiques. Les cases s'appellent des cellules.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Excel = tableur pour calculs</li>
+                            <li>Les cases = cellules</li>
+                            <li>Permet de faire des graphiques</li>
+                            <li>Idéal pour les budgets et listes</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 2 -->
+                <div class="chapitre-card" data-chapitre="2">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">02</span>
+                        <span class="chapitre-title">Les cellules, lignes et colonnes</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Comprendre l'organisation d'une feuille Excel.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Une feuille Excel, c'est comme une grande grille de mots croisés. Chaque case s'appelle une cellule.</p>
+                        <div class="exemple-box">
+                            <strong>L'organisation :</strong>
+                            <ul>
+                                <li><strong>Colonnes</strong> → de haut en bas (A, B, C, D...)</li>
+                                <li><strong>Lignes</strong> → de gauche à droite (1, 2, 3, 4...)</li>
+                                <li><strong>Cellule</strong> → une case, repérée par sa colonne et sa ligne (ex: A1, B3, C5)</li>
+                            </ul>
+                            <p><strong>Exemple :</strong> La cellule <strong>A1</strong> est la première case en haut à gauche.</p>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>C'est comme une grille de bataille navale. Chaque case a une lettre (colonne) et un numéro (ligne).</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Dans Excel, trouve la cellule B4. Clique dessus.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Comment s'appelle la première cellule en haut à gauche ? <strong>(A1)</strong></li>
+                            <li>Les colonnes sont repérées par des... <strong>(Lettres)</strong></li>
+                            <li>Les lignes sont repérées par des... <strong>(Chiffres)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Les colonnes sont repérées par :</p>
+                            <div class="quiz-option">A) Des chiffres</div>
+                            <div class="quiz-option correct">B) Des lettres ✅</div>
+                            <div class="quiz-option">C) Des couleurs</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La cellule B3 est :</p>
+                            <div class="quiz-option">A) La 3e colonne, 2e ligne</div>
+                            <div class="quiz-option correct">B) La 2e colonne, 3e ligne ✅</div>
+                            <div class="quiz-option">C) La 1e colonne, 1e ligne</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Une feuille Excel est organisée en colonnes (lettres) et lignes (chiffres). Chaque case est une cellule.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Colonnes = lettres (A, B, C)</li>
+                            <li>Lignes = chiffres (1, 2, 3)</li>
+                            <li>Cellule = colonne + ligne (A1, B3)</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 3 -->
+                <div class="chapitre-card" data-chapitre="3">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">03</span>
+                        <span class="chapitre-title">Saisir et modifier des données</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à écrire et modifier des données dans Excel.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Dans Excel, tu peux écrire des nombres, des mots ou des dates dans les cellules.</p>
+                        <div class="exemple-box">
+                            <strong>Comment saisir des données :</strong>
+                            <ul>
+                                <li>Clique sur une cellule</li>
+                                <li>Tape ce que tu veux écrire</li>
+                                <li>Appuie sur Entrée pour valider</li>
+                            </ul>
+                            <strong>Comment modifier :</strong>
+                            <ul>
+                                <li>Double-clique sur une cellule</li>
+                                <li>Modifie le texte</li>
+                                <li>Appuie sur Entrée</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu écris "Pommes" dans la cellule A1 et "3" dans la cellule B1. Tu as créé une liste de courses !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Dans Excel, crée une liste de 5 fruits dans la colonne A et leur quantité dans la colonne B.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Comment valider ce qu'on écrit dans une cellule ? <strong>(Appuyer sur Entrée)</strong></li>
+                            <li>Comment modifier une cellule déjà écrite ? <strong>(Double-cliquer)</strong></li>
+                            <li>Peut-on écrire des mots et des nombres ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Pour valider une donnée dans Excel, j'appuie sur :</p>
+                            <div class="quiz-option">A) Espace</div>
+                            <div class="quiz-option correct">B) Entrée ✅</div>
+                            <div class="quiz-option">C) Effacer</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour modifier une cellule, je :</p>
+                            <div class="quiz-option">A) Clique une fois</div>
+                            <div class="quiz-option correct">B) Double-clique ✅</div>
+                            <div class="quiz-option">C) Clique droit</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>On saisit des données en cliquant sur une cellule et en tapant. On valide avec Entrée. On modifie en double-cliquant.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Cliquer sur une cellule pour écrire</li>
+                            <li>Entrée pour valider</li>
+                            <li>Double-clic pour modifier</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 4 -->
+                <div class="chapitre-card" data-chapitre="4">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">04</span>
+                        <span class="chapitre-title">Les feuilles et classeurs</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Comprendre la différence entre une feuille et un classeur Excel.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Un classeur Excel, c'est comme un grand cahier avec plusieurs pages. Chaque page s'appelle une "feuille".</p>
+                        <div class="exemple-box">
+                            <strong>Les feuilles :</strong>
+                            <ul>
+                                <li>Par défaut, un classeur a 3 feuilles</li>
+                                <li>On les voit en bas de l'écran : Feuil1, Feuil2, Feuil3</li>
+                                <li>On peut ajouter ou supprimer des feuilles</li>
+                                <li>On peut renommer une feuille</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as un classeur pour tes devoirs. Feuille 1 = Maths, Feuille 2 = Français, Feuille 3 = Sciences. Tout est rangé dans le même classeur !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Ouvre un classeur Excel. Regarde en bas : combien de feuilles vois-tu ?</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Qu'est-ce qu'un classeur Excel ? <strong>(Un fichier avec plusieurs feuilles)</strong></li>
+                            <li>Combien de feuilles y a-t-il par défaut ? <strong>(3)</strong></li>
+                            <li>Peut-on renommer une feuille ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Un classeur Excel est :</p>
+                            <div class="quiz-option correct">A) Un fichier avec plusieurs feuilles ✅</div>
+                            <div class="quiz-option">B) Une seule feuille</div>
+                            <div class="quiz-option">C) Un graphique</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Les feuilles se trouvent :</p>
+                            <div class="quiz-option">A) En haut de l'écran</div>
+                            <div class="quiz-option correct">B) En bas de l'écran ✅</div>
+                            <div class="quiz-option">C) Au milieu de l'écran</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Un classeur contient plusieurs feuilles. On les voit en bas de l'écran. On peut les renommer ou en ajouter.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Classeur = fichier Excel</li>
+                            <li>Feuilles = pages du classeur</li>
+                            <li>3 feuilles par défaut</li>
+                            <li>Feuilles en bas de l'écran</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 5 -->
+                <div class="chapitre-card" data-chapitre="5">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">05</span>
+                        <span class="chapitre-title">Mise en forme des cellules</span>
+                        <span class="chapitre-badge">Débutant</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à mettre en forme les cellules pour les rendre plus lisibles.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Mettre en forme, c'est comme décorer un tableau pour qu'il soit plus joli et plus facile à lire.</p>
+                        <div class="exemple-box">
+                            <strong>Ce qu'on peut faire :</strong>
+                            <ul>
+                                <li><strong>Gras</strong> : mettre le texte en gras</li>
+                                <li><strong>Couleur</strong> : changer la couleur du texte</li>
+                                <li><strong>Fond</strong> : colorer la cellule</li>
+                                <li><strong>Bordures</strong> : mettre des lignes autour</li>
+                                <li><strong>Alignement</strong> : centrer ou aligner à gauche</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu fais un tableau de tes notes. Tu mets les titres en gras et en bleu, et les notes en vert. C'est plus beau et plus clair !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée un petit tableau avec "Nom" et "Âge". Mets les titres en gras et en couleur.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Pourquoi mettre en forme un tableau ? <strong>(Pour le rendre plus lisible)</strong></li>
+                            <li>Peut-on changer la couleur d'une cellule ? <strong>(Oui)</strong></li>
+                            <li>Que permet l'alignement ? <strong>(Placer le texte à gauche, au centre ou à droite)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Mettre en forme une cellule permet de :</p>
+                            <div class="quiz-option correct">A) La rendre plus lisible ✅</div>
+                            <div class="quiz-option">B) Effacer son contenu</div>
+                            <div class="quiz-option">C) La supprimer</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Les bordures permettent de :</p>
+                            <div class="quiz-option">A) Changer la couleur</div>
+                            <div class="quiz-option correct">B) Mettre des lignes autour ✅</div>
+                            <div class="quiz-option">C) Changer la police</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>La mise en forme rend les tableaux plus beaux et plus lisibles. On peut changer la couleur, le gras, les bordures, etc.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Mise en forme = décorer les cellules</li>
+                            <li>Gras, couleur, bordures</li>
+                            <li>Rend le tableau plus lisible</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 2 : Les formules de base -->
+                <h3 class="partie-title">Partie 2 : Les formules de base</h3>
+
+                <!-- Chapitre 6 -->
+                <div class="chapitre-card" data-chapitre="6">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">06</span>
+                        <span class="chapitre-title">Introduction aux formules</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Comprendre ce qu'est une formule dans Excel.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Une formule, c'est comme une petite calculatrice automatique dans Excel. Tu écris une formule et Excel fait le calcul tout seul !</p>
+                        <div class="exemple-box">
+                            <strong>Comment fonctionne une formule :</strong>
+                            <ul>
+                                <li>Toutes les formules commencent par <strong>=</strong> (le signe égal)</li>
+                                <li>Exemple : <span class="formule-box">=2+3</span> → Excel affiche 5</li>
+                                <li>On peut utiliser des cellules : <span class="formule-box">=A1+B1</span></li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as mis 3 dans la cellule A1 et 5 dans la cellule B1. Tu écris <span class="formule-box">=A1+B1</span> dans la cellule C1. Excel affiche 8 tout seul !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris 10 dans A1 et 20 dans B1. Dans C1, écris <span class="formule-box">=A1+B1</span>. Que vois-tu ?</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Par quel signe commence une formule ? <strong>(=)</strong></li>
+                            <li>Excel peut-il faire des calculs tout seul ? <strong>(Oui)</strong></li>
+                            <li>Peut-on utiliser des cellules dans une formule ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Une formule dans Excel commence par :</p>
+                            <div class="quiz-option">A) +</div>
+                            <div class="quiz-option correct">B) = ✅</div>
+                            <div class="quiz-option">C) *</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> <span class="formule-box">=A1+B1</span> permet de :</p>
+                            <div class="quiz-option correct">A) Additionner A1 et B1 ✅</div>
+                            <div class="quiz-option">B) Multiplier A1 et B1</div>
+                            <div class="quiz-option">C) Soustraire A1 et B1</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Les formules commencent par = et permettent de faire des calculs automatiques avec les données des cellules.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Toute formule commence par =</li>
+                            <li>On peut utiliser des cellules</li>
+                            <li>Excel calcule automatiquement</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 7 -->
+                <div class="chapitre-card" data-chapitre="7">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">07</span>
+                        <span class="chapitre-title">La fonction SOMME</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à additionner des nombres avec la fonction SOMME.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La fonction SOMME permet d'additionner plusieurs nombres en une seule formule. C'est comme une calculatrice qui additionne tout ce que tu veux.</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser SOMME :</strong>
+                            <ul>
+                                <li><span class="formule-box">=SOMME(A1:A5)</span> → additionne les cellules A1 à A5</li>
+                                <li><span class="formule-box">=SOMME(A1;B1;C1)</span> → additionne A1, B1 et C1</li>
+                                <li><span class="formule-box">=SOMME(10;20;30)</span> → additionne 10, 20 et 30</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as tes notes dans les cellules A1 à A5 : 12, 14, 16, 11, 15. Tu écris <span class="formule-box">=SOMME(A1:A5)</span> et Excel te donne le total : 68 !</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris 5 nombres dans les cellules A1 à A5. Dans A6, écris <span class="formule-box">=SOMME(A1:A5)</span>. Quel est le résultat ?</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait la fonction SOMME ? <strong>(Elle additionne des nombres)</strong></li>
+                            <li>Comment additionner les cellules A1 à A10 ? <strong>(=SOMME(A1:A10))</strong></li>
+                            <li>Peut-on additionner des nombres directement ? <strong>(Oui, =SOMME(2;4;6))</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> <span class="formule-box">=SOMME(2;4;6)</span> donne :</p>
+                            <div class="quiz-option">A) 10</div>
+                            <div class="quiz-option correct">B) 12 ✅</div>
+                            <div class="quiz-option">C) 8</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Pour additionner A1 à A10, j'écris :</p>
+                            <div class="quiz-option">A) =ADD(A1:A10)</div>
+                            <div class="quiz-option correct">B) =SOMME(A1:A10) ✅</div>
+                            <div class="quiz-option">C) =TOTAL(A1:A10)</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>SOMME additionne des nombres. On peut additionner une plage de cellules (A1:A5) ou des cellules séparées (A1;B1).</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>SOMME = addition</li>
+                            <li>Plage = A1:A5</li>
+                            <li>Ou cellules séparées = A1;B1</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 8 -->
+                <div class="chapitre-card" data-chapitre="8">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">08</span>
+                        <span class="chapitre-title">La fonction MOYENNE</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à calculer une moyenne avec la fonction MOYENNE.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La fonction MOYENNE calcule la moyenne d'une série de nombres. C'est très utile pour connaître la moyenne de tes notes !</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser MOYENNE :</strong>
+                            <ul>
+                                <li><span class="formule-box">=MOYENNE(A1:A5)</span> → moyenne des cellules A1 à A5</li>
+                                <li><span class="formule-box">=MOYENNE(10;15;20)</span> → moyenne de 10, 15 et 20</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as 5 notes : 12, 14, 16, 11, 15. La moyenne est (12+14+16+11+15)/5 = 13,6. Excel le fait tout seul avec <span class="formule-box">=MOYENNE(A1:A5)</span>.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris 5 notes dans les cellules A1 à A5. Dans A6, écris <span class="formule-box">=MOYENNE(A1:A5)</span>. Quelle est ta moyenne ?</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait la fonction MOYENNE ? <strong>(Elle calcule la moyenne)</strong></li>
+                            <li>Quelle est la moyenne de 10, 15 et 20 ? <strong>(15)</strong></li>
+                            <li>Peut-on calculer la moyenne de cellules non continues ? <strong>(Oui, =MOYENNE(A1;B1;C1))</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> <span class="formule-box">=MOYENNE(4;6;8)</span> donne :</p>
+                            <div class="quiz-option">A) 5</div>
+                            <div class="quiz-option correct">B) 6 ✅</div>
+                            <div class="quiz-option">C) 7</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La moyenne de 10, 20, 30 est :</p>
+                            <div class="quiz-option">A) 15</div>
+                            <div class="quiz-option correct">B) 20 ✅</div>
+                            <div class="quiz-option">C) 25</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>MOYENNE calcule la moyenne d'une série de nombres. On peut l'utiliser sur une plage ou sur des cellules séparées.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>MOYENNE = moyenne</li>
+                            <li>Plage = A1:A5</li>
+                            <li>Utile pour les notes</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 9 -->
+                <div class="chapitre-card" data-chapitre="9">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">09</span>
+                        <span class="chapitre-title">Les fonctions MIN et MAX</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à trouver la plus petite et la plus grande valeur.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>MIN trouve la plus petite valeur. MAX trouve la plus grande valeur. C'est comme chercher le plus petit et le plus grand nombre dans une liste.</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser MIN et MAX :</strong>
+                            <ul>
+                                <li><span class="formule-box">=MIN(A1:A5)</span> → plus petit nombre de A1 à A5</li>
+                                <li><span class="formule-box">=MAX(A1:A5)</span> → plus grand nombre de A1 à A5</li>
+                                <li><span class="formule-box">=MIN(10;5;20;3)</span> → donne 3</li>
+                                <li><span class="formule-box">=MAX(10;5;20;3)</span> → donne 20</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as les notes de ta classe : 8, 12, 15, 5, 18. <span class="formule-box">=MIN(A1:A5)</span> donne 5 (la plus basse). <span class="formule-box">=MAX(A1:A5)</span> donne 18 (la plus haute).</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris 5 nombres dans les cellules A1 à A5. Utilise MIN et MAX pour trouver le plus petit et le plus grand.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait MIN ? <strong>(Trouve la plus petite valeur)</strong></li>
+                            <li>Que fait MAX ? <strong>(Trouve la plus grande valeur)</strong></li>
+                            <li>Quel est le minimum de 4, 7, 2, 9 ? <strong>(2)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> <span class="formule-box">=MIN(5;3;8;2;10)</span> donne :</p>
+                            <div class="quiz-option">A) 5</div>
+                            <div class="quiz-option correct">B) 2 ✅</div>
+                            <div class="quiz-option">C) 10</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> <span class="formule-box">=MAX(3;7;1;9)</span> donne :</p>
+                            <div class="quiz-option">A) 1</div>
+                            <div class="quiz-option">B) 7</div>
+                            <div class="quiz-option correct">C) 9 ✅</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>MIN trouve la plus petite valeur, MAX trouve la plus grande valeur.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>MIN = minimum</li>
+                            <li>MAX = maximum</li>
+                            <li>Utile pour les statistiques</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 10 -->
+                <div class="chapitre-card" data-chapitre="10">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">10</span>
+                        <span class="chapitre-title">Les fonctions NB et NBVAL</span>
+                        <span class="chapitre-badge">Intermédiaire</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à compter des cellules avec NB et NBVAL.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>NB compte les cellules qui contiennent des nombres. NBVAL compte toutes les cellules non vides (nombres ou texte).</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser NB et NBVAL :</strong>
+                            <ul>
+                                <li><span class="formule-box">=NB(A1:A5)</span> → compte les cellules avec des nombres</li>
+                                <li><span class="formule-box">=NBVAL(A1:A5)</span> → compte toutes les cellules non vides</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as une liste avec des notes : 12, 14, "", 16, 11. NB compte 4 (les cellules avec des nombres). NBVAL compte 5 (toutes les cellules non vides).</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée une liste avec des nombres et des cellules vides. Utilise NB et NBVAL.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que compte NB ? <strong>(Les cellules avec des nombres)</strong></li>
+                            <li>Que compte NBVAL ? <strong>(Toutes les cellules non vides)</strong></li>
+                            <li>NBVAL compte-t-il le texte ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> NB compte :</p>
+                            <div class="quiz-option correct">A) Les nombres ✅</div>
+                            <div class="quiz-option">B) Le texte</div>
+                            <div class="quiz-option">C) Les cellules vides</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> NBVAL compte :</p>
+                            <div class="quiz-option">A) Uniquement les nombres</div>
+                            <div class="quiz-option correct">B) Toutes les cellules non vides ✅</div>
+                            <div class="quiz-option">C) Uniquement le texte</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>NB compte les nombres. NBVAL compte toutes les cellules non vides (nombres et texte).</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>NB = compte les nombres</li>
+                            <li>NBVAL = compte tout sauf les vides</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 3 : Fonctions conditionnelles -->
+                <h3 class="partie-title">Partie 3 : Les fonctions conditionnelles</h3>
+
+                <!-- Chapitre 11 -->
+                <div class="chapitre-card" data-chapitre="11">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">11</span>
+                        <span class="chapitre-title">La fonction SI</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à utiliser la fonction SI pour prendre des décisions.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>La fonction SI permet de tester une condition et d'afficher un résultat différent selon que la condition est vraie ou fausse.</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser SI :</strong>
+                            <div class="formule-box">=SI(condition; résultat_si_vrai; résultat_si_faux)</div>
+                            <ul>
+                                <li><span class="formule-box">=SI(A1>=10; "Réussi"; "Échec")</span></li>
+                                <li>Si A1 est >= 10, affiche "Réussi", sinon affiche "Échec"</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as une note dans la cellule A1. Tu veux savoir si c'est réussi ou échec. <span class="formule-box">=SI(A1>=10; "Réussi"; "Échec")</span></p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris une note dans A1. Dans B1, écris <span class="formule-box">=SI(A1>=10; "Réussi"; "Échec")</span>.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait la fonction SI ? <strong>(Elle teste une condition)</strong></li>
+                            <li>Qu'affiche SI(A1>=12; "Bien"; "À travailler") si A1=15 ? <strong>("Bien")</strong></li>
+                            <li>Peut-on utiliser SI avec du texte ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> <span class="formule-box">=SI(5>3; "Vrai"; "Faux")</span> donne :</p>
+                            <div class="quiz-option correct">A) "Vrai" ✅</div>
+                            <div class="quiz-option">B) "Faux"</div>
+                            <div class="quiz-option">C) Une erreur</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> La fonction SI permet de :</p>
+                            <div class="quiz-option correct">A) Prendre des décisions ✅</div>
+                            <div class="quiz-option">B) Additionner des nombres</div>
+                            <div class="quiz-option">C) Calculer une moyenne</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>SI teste une condition et affiche un résultat selon qu'elle est vraie ou fausse.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>SI = condition</li>
+                            <li>Structure : =SI(condition; vrai; faux)</li>
+                            <li>Utile pour les décisions</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 12 -->
+                <div class="chapitre-card" data-chapitre="12">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">12</span>
+                        <span class="chapitre-title">Les fonctions ET et OU</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à utiliser ET et OU avec la fonction SI.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>ET et OU permettent de faire des conditions plus complexes. ET vérifie que toutes les conditions sont vraies. OU vérifie qu'au moins une condition est vraie.</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser ET et OU :</strong>
+                            <ul>
+                                <li><span class="formule-box">=SI(ET(A1>=10; A1<=20); "Entre 10 et 20"; "Pas entre")</span></li>
+                                <li><span class="formule-box">=SI(OU(A1<5; A1>15); "Note extrême"; "Note moyenne")</span></li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu veux savoir si une note est entre 10 et 20. <span class="formule-box">=SI(ET(A1>=10; A1<=20); "OK"; "Hors cadre")</span></p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Écris une note dans A1. Utilise ET pour vérifier si elle est entre 0 et 20.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait ET ? <strong>(Vérifie que toutes les conditions sont vraies)</strong></li>
+                            <li>Que fait OU ? <strong>(Vérifie qu'au moins une condition est vraie)</strong></li>
+                            <li>Peut-on utiliser ET et OU ensemble ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> ET(A1>=5; A1<=10) est vrai si A1 = 7 ?</p>
+                            <div class="quiz-option correct">A) Oui ✅</div>
+                            <div class="quiz-option">B) Non</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> OU(A1<5; A1>10) est vrai si A1 = 3 ?</p>
+                            <div class="quiz-option correct">A) Oui ✅</div>
+                            <div class="quiz-option">B) Non</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>ET vérifie que toutes les conditions sont vraies. OU vérifie qu'au moins une condition est vraie.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>ET = toutes les conditions</li>
+                            <li>OU = au moins une condition</li>
+                            <li>Utilisés avec SI</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 13 -->
+                <div class="chapitre-card" data-chapitre="13">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">13</span>
+                        <span class="chapitre-title">La fonction RECHERCHEV</span>
+                        <span class="chapitre-badge">Expert</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à chercher des données avec RECHERCHEV.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>RECHERCHEV permet de chercher une information dans un tableau. C'est comme chercher un mot dans un dictionnaire.</p>
+                        <div class="exemple-box">
+                            <strong>Comment utiliser RECHERCHEV :</strong>
+                            <div class="formule-box">=RECHERCHEV(valeur_cherchée; tableau; numéro_colonne; [valeur_proche])</div>
+                            <p><strong>Exemple :</strong> Tu as un tableau de notes. Tu cherches la note d'un élève.</p>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as un tableau avec "Nom" dans la colonne A et "Note" dans la colonne B. <span class="formule-box">=RECHERCHEV("Lucas"; A:B; 2; 0)</span> cherche "Lucas" et donne sa note.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée un petit tableau avec 3 noms et 3 notes. Utilise RECHERCHEV pour trouver la note d'un élève.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>Que fait RECHERCHEV ? <strong>(Elle cherche une valeur dans un tableau)</strong></li>
+                            <li>Dans RECHERCHEV, que représente le numéro de colonne ? <strong>(La colonne où se trouve le résultat)</strong></li>
+                            <li>RECHERCHEV est-elle utile pour des bases de données ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> RECHERCHEV permet de :</p>
+                            <div class="quiz-option correct">A) Chercher une valeur dans un tableau ✅</div>
+                            <div class="quiz-option">B) Additionner des nombres</div>
+                            <div class="quiz-option">C) Faire une moyenne</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> RECHERCHEV a besoin de :</p>
+                            <div class="quiz-option">A) D'une seule colonne</div>
+                            <div class="quiz-option correct">B) D'un tableau ✅</div>
+                            <div class="quiz-option">C) D'une seule ligne</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>RECHERCHEV cherche une valeur dans un tableau et retourne une information correspondante.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>RECHERCHEV = recherche verticale</li>
+                            <li>Cherche dans la 1ère colonne</li>
+                            <li>Retourne une valeur d'une autre colonne</li>
+                            <li>Très utile pour les bases de données</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- PARTIE 4 : Analyse de données -->
+                <h3 class="partie-title">Partie 4 : Analyse de données</h3>
+
+                <!-- Chapitre 14 -->
+                <div class="chapitre-card" data-chapitre="14">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">14</span>
+                        <span class="chapitre-title">Filtrer et trier</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à filtrer et trier des données dans Excel.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Filtrer, c'est comme utiliser un tamis pour ne garder que ce qui t'intéresse. Trier, c'est comme ranger tes affaires dans l'ordre.</p>
+                        <div class="exemple-box">
+                            <strong>Comment faire :</strong>
+                            <ul>
+                                <li><strong>Filtrer</strong> → sélectionne les données, clique sur "Filtrer" puis choisis ce que tu veux voir</li>
+                                <li><strong>Trier</strong> → sélectionne les données, clique sur "Trier" et choisis l'ordre (A→Z ou Z→A, petit→grand ou grand→petit)</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as une liste d'élèves avec leurs notes. Tu peux filtrer pour ne voir que ceux qui ont plus de 15/20. Tu peux trier pour voir les meilleurs en premier.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée une liste de 10 personnes avec des notes. Filtre pour ne voir que les notes supérieures à 12. Trie les résultats du plus grand au plus petit.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi sert le filtre ? <strong>(À ne garder que certaines données)</strong></li>
+                            <li>À quoi sert le tri ? <strong>(À ranger dans l'ordre)</strong></li>
+                            <li>Peut-on combiner filtre et tri ? <strong>(Oui)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Le filtre permet de :</p>
+                            <div class="quiz-option correct">A) Ne garder que certaines données ✅</div>
+                            <div class="quiz-option">B) Additionner des nombres</div>
+                            <div class="quiz-option">C) Changer les couleurs</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Trier de A à Z permet de :</p>
+                            <div class="quiz-option">A) Ranger du plus petit au plus grand</div>
+                            <div class="quiz-option correct">B) Ranger en ordre alphabétique ✅</div>
+                            <div class="quiz-option">C) Ranger du plus grand au plus petit</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Filtrer permet de ne garder que certaines données. Trier permet de ranger dans l'ordre (alphabétique ou numérique).</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Filtrer = sélectionner des données</li>
+                            <li>Trier = ranger dans l'ordre</li>
+                            <li>Utile pour analyser des données</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Chapitre 15 -->
+                <div class="chapitre-card" data-chapitre="15">
+                    <div class="chapitre-header" onclick="toggleChapitre(this)">
+                        <span class="chapitre-number">15</span>
+                        <span class="chapitre-title">Les graphiques</span>
+                        <span class="chapitre-badge">Avancé</span>
+                        <span class="chapitre-toggle">▼</span>
+                    </div>
+                    <div class="chapitre-content">
+                        <h4><span class="objectif-icon">🎯</span> Objectif</h4>
+                        <p>Apprendre à créer des graphiques pour visualiser des données.</p>
+                        
+                        <h4>📖 Explication simple</h4>
+                        <p>Les graphiques permettent de voir les données autrement. C'est comme transformer des chiffres en dessins pour mieux comprendre.</p>
+                        <div class="exemple-box">
+                            <strong>Comment créer un graphique :</strong>
+                            <ul>
+                                <li>Sélectionne tes données</li>
+                                <li>Va dans le menu "Insertion"</li>
+                                <li>Choisis un type de graphique (camembert, barres, courbes...)</li>
+                            </ul>
+                        </div>
+                        
+                        <h4>💡 Exemple concret</h4>
+                        <p>Tu as les notes de ta classe. Un graphique en barres montre très bien qui a eu la meilleure note.</p>
+                        
+                        <h4>✏️ Activité</h4>
+                        <p>Crée un tableau avec 5 noms et 5 notes. Crée un graphique en barres avec ces données.</p>
+                        
+                        <h4>✅ Exercice</h4>
+                        <ol style="list-style: decimal; padding-left: var(--spacing-6); color: var(--color-gray-600);">
+                            <li>À quoi servent les graphiques ? <strong>(À visualiser des données)</strong></li>
+                            <li>Quel type de graphique pour comparer des catégories ? <strong>(Graphique en barres)</strong></li>
+                            <li>Quel type de graphique pour montrer des proportions ? <strong>(Camembert)</strong></li>
+                        </ol>
+                        
+                        <h4>📝 Quiz</h4>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 1 :</strong> Un graphique en barres sert à :</p>
+                            <div class="quiz-option correct">A) Comparer des données ✅</div>
+                            <div class="quiz-option">B) Additionner des nombres</div>
+                            <div class="quiz-option">C) Faire des calculs</div>
+                        </div>
+                        <div style="margin: var(--spacing-2) 0;">
+                            <p><strong>Question 2 :</strong> Un camembert sert à :</p>
+                            <div class="quiz-option">A) Comparer des données</div>
+                            <div class="quiz-option correct">B) Montrer des proportions ✅</div>
+                            <div class="quiz-option">C) Faire des calculs</div>
+                        </div>
+                        
+                        <h4>📌 Résumé</h4>
+                        <p>Les graphiques permettent de visualiser les données. On peut utiliser des barres, des camemberts, des courbes, etc.</p>
+                        
+                        <h4>🔑 Points clés</h4>
+                        <ul>
+                            <li>Graphiques = visualisation des données</li>
+                            <li>Barres = comparaison</li>
+                            <li>Camembert = proportions</li>
+                            <li>Courbes = évolution</li>
+                        </ul>
+                        <button class="btn btn-primary btn-small" onclick="marquerTermine(this)">✅ Marquer comme terminé</button>
+                    </div>
+                </div>
+
+                <!-- Suite des chapitres -->
+                <div style="text-align: center; padding: var(--spacing-8); margin-top: var(--spacing-6); background: var(--glass-bg); border-radius: var(--border-radius-xl);">
+                    <p style="font-size: var(--font-size-lg); margin-bottom: var(--spacing-4);">
+                        📚 <strong>50 chapitres</strong> pour maîtriser Excel de A à Z.<br>
+                        Les chapitres 16 à 50 sont disponibles dans la version complète.
+                    </p>
+                    <a href="inscription.html" class="btn btn-primary btn-large">🚀 Commencer la formation complète</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo" aria-label="Pied de page">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-brand">
+                    <div class="logo">
+                        <a href="index.html">
+                            <span class="logo-gradient">HARISS</span>
+                            <span class="logo-subtitle">Academy</span>
+                        </a>
+                    </div>
+                    <p class="footer-description">HARISS – L'informatique à la portée de tous.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="YouTube">▶️</a>
+                        <a href="#" aria-label="LinkedIn">🔗</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Formations</h4>
+                    <ul>
+                        <li><a href="formation-word.html">Microsoft Word</a></li>
+                        <li><a href="formation-excel.html">Microsoft Excel</a></li>
+                        <li><a href="formation-powerpoint.html">Microsoft PowerPoint</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Ressources</h4>
+                    <ul>
+                        <li><a href="exercices.html">Exercices</a></li>
+                        <li><a href="quiz.html">Quiz</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="mentions-legales.html">Mentions légales</a></li>
+                        <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+                        <li><a href="conditions-utilisation.html">Conditions d'utilisation</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 HARISS Academy. Tous droits réservés.</p>
+                <p class="footer-credits">Fait avec ❤️ pour l'apprentissage de tous</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+    <script>
+        // Fonctions identiques à la formation Word
+        function toggleChapitre(header) {
+            const card = header.closest('.chapitre-card');
+            if (!card) return;
+            const isOpen = card.classList.contains('open');
+            document.querySelectorAll('.chapitre-card.open').forEach(c => c.classList.remove('open'));
+            if (!isOpen) {
+                card.classList.add('open');
+            }
+            updateProgression();
+        }
+
+        function ouvrirTous() {
+            document.querySelectorAll('.chapitre-card').forEach(c => c.classList.add('open'));
+            updateProgression();
+        }
+
+        function fermerTous() {
+            document.querySelectorAll('.chapitre-card').forEach(c => c.classList.remove('open'));
+            updateProgression();
+        }
+
+        function marquerTermine(btn) {
+            const card = btn.closest('.chapitre-card');
+            if (!card) return;
+            card.classList.add('termine');
+            btn.textContent = '✅ Terminé !';
+            btn.disabled = true;
+            btn.style.opacity = '0.6';
+            updateProgression();
+        }
+
+        function updateProgression() {
+            const total = document.querySelectorAll('.chapitre-card').length;
+            const termines = document.querySelectorAll('.chapitre-card.termine').length;
+            const pourcentage = Math.round((termines / total) * 100);
+            
+            const progressFill = document.getElementById('progressFill');
+            const chapitreCount = document.getElementById('chapitreCount');
+            
+            if (progressFill) {
+                progressFill.style.width = pourcentage + '%';
+            }
+            if (chapitreCount) {
+                chapitreCount.textContent = `${termines}/${total} chapitres`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            updateProgression();
+        });
+    </script>
+</body>
+</html>

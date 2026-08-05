@@ -1,0 +1,48 @@
+# ============================================================
+# ROBOTS.TXT – HARISS ACADEMY
+# Instructions pour les moteurs de recherche
+# ============================================================
+
+# Autoriser tous les robots à explorer le site
+User-agent: *
+Allow: /
+
+# Interdire l'accès à certains dossiers
+Disallow: /assets/
+Disallow: /css/
+Disallow: /js/
+
+# Indiquer l'emplacement du sitemap
+Sitemap: https://hariss.fr/sitemap.xml
+
+# Délai entre les requêtes (pour les robots respectueux)
+Crawl-delay: 1
+
+# ============================================================
+# RÈGLES SPÉCIFIQUES POUR CERTAINS ROBOTS
+# ============================================================
+
+# Googlebot (optimisation)
+User-agent: Googlebot
+Allow: /
+Allow: /assets/images/
+Disallow: /assets/documents/
+Sitemap: https://hariss.fr/sitemap.xml
+
+# Bingbot
+User-agent: Bingbot
+Allow: /
+Sitemap: https://hariss.fr/sitemap.xml
+
+# ============================================================
+# BLOCAGE DES ROBOTS MALVEILLANTS (exemples)
+# ============================================================
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
